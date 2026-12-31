@@ -1,31 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1" name="viewport" />
   <meta content="#ffffff" name="theme-color" />
   <meta content="#da532c" name="msapplication-TileColor" />
-
   
-  
-  
-  
+  <link rel="alternate" type="application/rss+xml" title="Adam&#39;s Entropy" href="https://www.adamgetchell.org/rss.xml" />
+  <link rel="alternate" type="application/atom+xml" title="Adam&#39;s Entropy" href="https://www.adamgetchell.org/atom.xml" />
   
 
   
+  
+  
+  
+  
 
   
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.1/css/academicons.min.css" integrity="sha384-FIue+PI4SsI9XfHCz8dBLg33b0c1fMJgNU3X//L26FYbGnlSEfWmNT7zgWc2N9b6" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css" integrity="sha256-AbA177XfpSnFEvgpYu1jMygiLabzPCJCRIBtR5jGc0k=" crossorigin="anonymous">
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.6/css/academicons.min.css" integrity="sha384-IAnhEDrYZnLsYcVzowpizdxXTHFovW5/CkZObGfY2QuaCKaQpvLCjj45LGb4Q/yE" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css" integrity="sha384-qrALq7+6jBOZIQsNnT6xGkMDru64qD6uTlDra39xrt2SoXl4pO3FX6Roz/RpR/BS" crossorigin="anonymous">
   <link href="https://www.adamgetchell.org/deep-thought.css" rel="stylesheet" />
   
   
 
   <title>
     
-Adam&#x27;s Entropy | Can LIGO Detect A Graviton?
+Adam&#39;s Entropy | Can LIGO Detect A Graviton?
 
   </title>
 
@@ -34,12 +38,17 @@ Adam&#x27;s Entropy | Can LIGO Detect A Graviton?
   
 
   
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/katex.min.css" integrity="sha384-BEr4uE5jhhMZajMxrUuiDsUH3oYU4Sa5CAHJFgwRcgDPPGPQYWen85GahgSWzGOr" crossorigin="anonymous">
+  <style>
+    /* Keep wide equations scrollable inside the article, including their left edge. */
+    .katex-display { overflow-x: auto; padding-block: 0.5em; }
+    .katex-display > .katex { min-width: max-content; }
+  </style>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/katex.min.js" integrity="sha384-XiaKOUE+Icv8TQR/khDY2VqGlKBvSNShT4Fj7d5e+K0XvRjP1jhIpNN18oG+Vvd/" crossorigin="anonymous"></script>
 
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/mathtex-script-type.min.js" integrity="sha384-jiBVvJ8NGGj5n7kJaiWwWp9AjC+Yh8rhZY3GtAX8yU28azcLgoRo4oukO87g7zDT" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/contrib/mathtex-script-type.min.js" integrity="sha384-W8gaN87yMtPe/iAcxlyIDA8OVOzZvVD4c/HEE6QHhIyo8yHnVSXLzzy+eNWwpivm" crossorigin="anonymous"></script>
   
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/contrib/auto-render.min.js" integrity="sha384-EuueiR9dKnqzLXvC6pAUEt3tJ1tkTlO97f7N3Ce89pwD4ImNXZ4caczsLvoGyxPi" crossorigin="anonymous"></script>
   
   
 </head>
@@ -48,12 +57,13 @@ Adam&#x27;s Entropy | Can LIGO Detect A Graviton?
   <nav aria-label="section navigation" class="navbar is-light" role="navigation">
     <div class="container">
       <div class="navbar-brand">
-        <a class="navbar-item is-size-5 has-text-weight-bold" href="https:&#x2F;&#x2F;www.adamgetchell.org">Adam&#x27;s Entropy</a>
-        <a aria-expanded="false" aria-label="menu" class="navbar-burger burger" data-target="navMenu" role="button">
+        <a class="navbar-item is-size-5 has-text-weight-bold" href="https://www.adamgetchell.org">Adam&#39;s Entropy</a>
+        <button type="button" aria-expanded="false" aria-label="menu" class="navbar-burger" aria-controls="navMenu">
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
-        </a>
+          <span aria-hidden="true"></span>
+        </button>
       </div>
       <div class="navbar-menu" id="navMenu">
         <div class="navbar-end has-text-centered">
@@ -62,89 +72,43 @@ Adam&#x27;s Entropy | Can LIGO Detect A Graviton?
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;about">
+          <a class="navbar-item has-text-weight-semibold" href="/about">
             About
           </a>
           
           
           
-          
-            
-            
-            
-              
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;">
+          <a class="navbar-item has-text-weight-semibold" href="/">
             Home
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;papers">
+          <a class="navbar-item has-text-weight-semibold" href="/papers">
             Papers
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-              
-            
-          
-          <a class="navbar-item has-text-weight-semibold is-active" href="&#x2F;posts">
+          <a class="navbar-item has-text-weight-semibold is-active" href="/posts">
             Posts
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;projects">
+          <a class="navbar-item has-text-weight-semibold" href="/projects">
             Projects
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;tags">
+          <a class="navbar-item has-text-weight-semibold" href="/tags">
             Tags
           </a>
           
           
           
-          <a class="navbar-item" id="nav-search" title="Search" data-target="#search-modal">
+          <a class="navbar-item" id="nav-search" title="Search" href="https://www.adamgetchell.org/search/">
             <span class="icon">
               <i class="fas fa-search"></i>
             </span>
@@ -186,6 +150,7 @@ Adam&#x27;s Entropy | Can LIGO Detect A Graviton?
   <span><time datetime="2011-12-28T17:51:16-08:00">December 28, 2011</time></span>
 </span>
 
+              
             </div>
             <div class="column is-4 has-text-right-desktop">
               
@@ -209,36 +174,28 @@ Adam&#x27;s Entropy | Can LIGO Detect A Graviton?
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/gravitational-waves/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>gravitational-waves</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/graviton/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>graviton</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/ligo/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>ligo</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/physics/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>physics</span>
     </span>
   </a>
@@ -302,10 +259,10 @@ you'll detect 4 gravitons.</p>
 <p>From the Sun, there are $10^{8}$W of gravitons and $10^{25}$W of
 neutrinos, and we can detect gravitons about $10^{-35}$ less than
 neutrinos.</p>
-<p>Special thanks to <a rel="noopener nofollow noreferrer" target="_blank" href="https://katex.org">KaTeX</a> for rendering the math on this site.<sup class="footnote-reference"><a href="#1">1</a></sup></p>
+<p>Special thanks to <a rel="noopener nofollow noreferrer external" target="_blank" href="https://katex.org">KaTeX</a> for rendering the math on this site.<sup class="footnote-reference"><a href="#1">1</a></sup></p>
 <p><em>N.B. There were good follow-up posts on the now-defunct Cosmic Variance blog (formerly at Discover Magazine) that provided background information on gravitational waves, including "Catching the Waves" (2009) and "The Difficult Childhood of Gravitational Waves" (2007).</em></p>
 <div class="footnote-definition" id="1"><sup class="footnote-definition-label">1</sup>
-<p>This site is built with <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.getzola.org">Zola</a> (theme: DeepThought) and uses <a rel="noopener nofollow noreferrer" target="_blank" href="https://katex.org">KaTeX</a> auto-render for <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.latex-project.org">LaTeX</a>-style math.</p>
+<p>This site is built with <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.getzola.org">Zola</a> (theme: DeepThought) and uses <a rel="noopener nofollow noreferrer external" target="_blank" href="https://katex.org">KaTeX</a> auto-render for <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.latex-project.org">LaTeX</a>-style math.</p>
 </div>
 
           </div>
@@ -318,6 +275,8 @@ neutrinos.</p>
 
 
   
+
+  
   <section class="modal" id="search-modal">
     <div class="modal-background"></div>
     <div class="modal-card">
@@ -325,14 +284,16 @@ neutrinos.</p>
         <p class="modal-card-title">Search</p>
       </header>
       <section class="modal-card-body">
-        <div class="field mb-2">
-          <div class="control">
-            <input class="input" id="search" placeholder="Search this website." type="search" />
-          </div>
-        </div>
-        <div class="search-results">
-          <div class="search-results__items"></div>
-        </div>
+        
+  <div class="field mb-2">
+    <div class="control">
+      <input class="input" id="search" aria-label="Search" placeholder="Search this website." type="search" />
+    </div>
+  </div>
+  <div class="search-results">
+    <div class="search-results__items" aria-live="polite"></div>
+  </div>
+  
       </section>
     </div>
     <button aria-label="close" class="modal-close is-large"></button>
@@ -360,7 +321,7 @@ neutrinos.</p>
           
           
 <div class="level-item has-text-centered">
-  <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;www.adamgetchell.org&#x2F;posts&#x2F;2016-08-11-public-identity&#x2F;">
+  <a class="button is-black is-outlined" href="https://www.adamgetchell.org/posts/2016-08-11-public-identity/">
     
     Secure, Verifiable, Public Identity
     

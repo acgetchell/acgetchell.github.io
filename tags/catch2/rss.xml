@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+      <title>Adam&#39;s Entropy - catch2</title>
+      <link>https://www.adamgetchell.org</link>
+      <description>One particular random walk through life.</description>
+      <generator>Zola</generator>
+      <language>en</language>
+      <atom:link href="https://www.adamgetchell.org/tags/catch2/rss.xml" rel="self" type="application/rss+xml"/>
+      <lastBuildDate>Fri, 20 May 2022 12:57:43 -0700</lastBuildDate>
+      <item>
+          <title>A Tale of Two Test Frameworks</title>
+          <pubDate>Fri, 20 May 2022 12:57:43 -0700</pubDate>
+          <author>Unknown</author>
+          <link>https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/</link>
+          <guid>https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/</guid>
+          <description xml:base="https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/">&lt;p&gt;As I&#39;ve mentioned earlier, I&#39;m writing some &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.adamgetchell.org/CDT-plusplus/&quot;&gt;scientific code&lt;/a&gt; that needs to be accurate and fast.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;That is, some entity other than me should check for inevitable errors.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;So I started Test Driven Development using &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/google/googletest&quot;&gt;GoogleTest&lt;/a&gt;. Then I saw Behavior Driven Development (&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://cucumber.io/docs/gherkin/reference/&quot;&gt;BDD&lt;/a&gt;) and switched to &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/catchorg/Catch2&quot;&gt;Catch2&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This was a bit of a headache, as I had to essentially rewrite tests from scratch, but I learned to write better tests.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;That went well, but when I had a few folks look over the code, they noted the difficulty of getting the stack up and running&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#1&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Also, &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://gcc.gnu.org&quot;&gt;gcc&lt;/a&gt; started not being able to compile the project with tests enabled, which you can check by running on Docker, as given below.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;So I looked around again, and found &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/doctest/doctest&quot;&gt;doctest&lt;/a&gt;, which was based on &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/catchorg/Catch2&quot;&gt;Catch2&lt;/a&gt; but offered &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/doctest/doctest/blob/master/doc/markdown/benchmarks.md&quot;&gt;much faster compile times&lt;/a&gt; and the model of
+including tests right into the code (although I opted to keep them separate, for now). Around this time I&#39;d asked someone else to look at a few things in my project, so
+it seemed like a good time to try it out.&lt;/p&gt;
+&lt;p&gt;Then Catch2 dropped the long awaited &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/catchorg/Catch2/blob/devel/docs/release-notes.md&quot;&gt;v3&lt;/a&gt;, so --&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Yep, let&#39;s compare.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;It turns out that much of the migration work I did from &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/catchorg/Catch2&quot;&gt;Catch2&lt;/a&gt; -&amp;gt; &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/doctest/doctest&quot;&gt;doctest&lt;/a&gt; was also necessary for Catch2 v2 -&amp;gt; Catch2 v3.&lt;/p&gt;
+&lt;p&gt;So now I have &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/acgetchell/CDT-plusplus/tree/5f37c325a5d6a1c1c16baffe3ab250565739d4f6&quot;&gt;features/doctest&lt;/a&gt; and &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/acgetchell/CDT-plusplus/tree/6a934ed16423121ee129111e748272f9e5b8f55e&quot;&gt;features/catch2v3&lt;/a&gt; for side-by-side comparison.&lt;/p&gt;
+&lt;p&gt;Right away, I noticed that &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://releases.llvm.org/13.0.0/tools/clang/tools/extra/docs/ReleaseNotes.html&quot;&gt;clang-tidy&lt;/a&gt; does not like &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/doctest/doctest&quot;&gt;doctest&lt;/a&gt;:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #F8F8F2; background-color: #272822;&quot; &gt;&lt;code data-lang=&quot;shellscript&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;adam@hapkido&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; ~&lt;/span&gt;&lt;span&gt; $&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; clang-tidy&lt;/span&gt;&lt;span style=&quot;color: #AE81FF;&quot;&gt; --version&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;Homebrew&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; LLVM version&lt;/span&gt;&lt;span style=&quot;color: #AE81FF;&quot;&gt; 13.0.1&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;  Optimized&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; build.&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;  Default&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; target: arm64-apple-darwin21.5.0&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;  Host&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; CPU: cyclone&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;(&lt;em&gt;Full &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://gist.github.com/acgetchell/b1931e063ddfde033dd5702ee42d632f#file-doctest-clang-tidy&quot;&gt;doctest clang-tidy output&lt;/a&gt;:&lt;/em&gt;)&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #F8F8F2; background-color: #272822;&quot; &gt;&lt;code data-lang=&quot;shellscript&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;adam@hapkido&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; ~/projects/CDT-plusplus&lt;/span&gt;&lt;span&gt; (develop) $ git checkout feature/doctest&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;Switched&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; to branch &amp;#39;feature/doctest&amp;#39;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;Your&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; branch is up to date with &amp;#39;origin/feature/doctest&amp;#39;.&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;adam@hapkido&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; ~/projects/CDT-plusplus&lt;/span&gt;&lt;span&gt; (feature/doctest) $ cd scripts/&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;adam@hapkido&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; ~/projects/CDT-plusplus/scripts&lt;/span&gt;&lt;span&gt; (feature/doctest) $ ./clang-tidy.sh&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #66D9EF;&quot;&gt;...&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; elided ...&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;--&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; Build files have been written to: /Users/adam/projects/CDT-plusplus/build&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;[2/26] Building CXX object tests/CMakeFiles/CDT_test.dir/Settings_test.cpp.o&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;/Users/adam/projects/CDT-plusplus/tests/Settings_test.cpp:19:1:&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; warning: initialization of &amp;#39;DOCTEST_ANON_VAR_3&amp;#39; with static storage duration may throw an exception that cannot be caught&lt;/span&gt;&lt;span&gt; [cert-err58-cpp]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;SCENARIO(&amp;quot;Check settings&amp;quot;&lt;/span&gt;&lt;span style=&quot;color: #FD971F;&quot;&gt; *&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; doctest::may_fail&lt;/span&gt;&lt;span&gt;())&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;^&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:2800:24:&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; note: expanded from macro &amp;#39;SCENARIO&amp;#39;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #88846F;&quot;&gt;#define SCENARIO(name) DOCTEST_SCENARIO(name)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;                       ^&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:2716:32:&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; note: expanded from macro &amp;#39;DOCTEST_SCENARIO&amp;#39;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #88846F;&quot;&gt;#define DOCTEST_SCENARIO(name) DOCTEST_TEST_CASE(&amp;quot;  Scenario: &amp;quot; name)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;                               ^&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:2012:5:&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; note: expanded from macro &amp;#39;DOCTEST_TEST_CASE&amp;#39;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;    DOCTEST_CREATE_AND_REGISTER_FUNCTION(DOCTEST_ANONYMOUS(DOCTEST_ANON_FUNC_&lt;/span&gt;&lt;span&gt;), decorators)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;    ^&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;note:&lt;/span&gt;&lt;span&gt; (skipping&lt;/span&gt;&lt;span style=&quot;color: #AE81FF;&quot;&gt; 3&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; expansions in backtrace&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt; use&lt;/span&gt;&lt;span style=&quot;color: #AE81FF;&quot;&gt; -fmacro-backtrace-limit=0&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; to see all&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:365:29:&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; note: expanded from macro &amp;#39;DOCTEST_CAT&amp;#39;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #88846F;&quot;&gt;#define DOCTEST_CAT(s1, s2) DOCTEST_CAT_IMPL(s1, s2)&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;                            ^&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:364:34:&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; note: expanded from macro &amp;#39;DOCTEST_CAT_IMPL&amp;#39;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #88846F;&quot;&gt;#define DOCTEST_CAT_IMPL(s1, s2) s1##s2&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;                                 ^&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;note:&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; expanded from here&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:1438:9:&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; note: possibly throwing constructor declared here&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;        TestCase(funcType&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; test, const char&lt;/span&gt;&lt;span style=&quot;color: #FD971F;&quot;&gt;*&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; file, unsigned line, const TestSuite&lt;/span&gt;&lt;span&gt;&amp;amp;&lt;/span&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt; test_suite,&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #66D9EF;&quot;&gt;...&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; etc ...&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;However, it does swimmingly with &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://pvs-studio.com/en/&quot;&gt;PVS-Studio&lt;/a&gt;:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/html/index-doctest.html&quot;&gt;Results&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Now, let&#39;s switch to the &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/acgetchell/CDT-plusplus/tree/6a934ed16423121ee129111e748272f9e5b8f55e&quot;&gt;features/catch2v3&lt;/a&gt; branch:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #F8F8F2; background-color: #272822;&quot; &gt;&lt;code data-lang=&quot;shellscript&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;adam@hapkido&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; ~/projects/CDT-plusplus&lt;/span&gt;&lt;span&gt; (feature/doctest) $ git checkout feature/catch2v3&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;Switched&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; to branch &amp;#39;feature/catch2v3&amp;#39;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;Your&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; branch is up to date with &amp;#39;origin/feature/catch2v3&amp;#39;.&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;And run &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://releases.llvm.org/13.0.0/tools/clang/tools/extra/docs/ReleaseNotes.html&quot;&gt;clang-tidy&lt;/a&gt;:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #F8F8F2; background-color: #272822;&quot; &gt;&lt;code data-lang=&quot;shellscript&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #66D9EF;&quot;&gt;...&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; elided ...&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;[13/26] Building CXX object tests/CMakeFiles/CDT_test.dir/Manifold_test.cpp.o&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;/Users/adam/projects/CDT-plusplus/tests/Manifold_test.cpp:179:9:&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; warning: &amp;#39;const auto manifold_type&amp;#39; can be declared as &amp;#39;const auto *const manifold_type&amp;#39;&lt;/span&gt;&lt;span&gt; [readability-qualified-auto]&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;        auto&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; const  manifold_type = typeid&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;manifold.get_triangulation&lt;/span&gt;&lt;span&gt;())&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt;.name&lt;/span&gt;&lt;span&gt;();&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;        ^~~~~~~~~~&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;        const&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; auto&lt;/span&gt;&lt;span style=&quot;color: #FD971F;&quot;&gt; *&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt;const&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #66D9EF;&quot;&gt;...&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; etc ...&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;It&#39;s pretty much clear of anything &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/catchorg/Catch2&quot;&gt;Catch2&lt;/a&gt;-related.&lt;/p&gt;
+&lt;p&gt;However, the &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://pvs-studio.com/en/&quot;&gt;PVS-Studio&lt;/a&gt; output is tragic.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/html/index-catch2.html&quot;&gt;Results&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Recall, these are the exact same tests!&lt;/p&gt;
+&lt;p&gt;So, which one should I use going forward?&lt;/p&gt;
+&lt;p&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://twitter.com/adamgetchell/status/1528791092748906496&quot;&gt;Twitter Poll&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;N.B. If you&#39;re curious, you can play around with this yourself via &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.docker.com&quot;&gt;Docker&lt;/a&gt;:&lt;/p&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #F8F8F2; background-color: #272822;&quot; &gt;&lt;code data-lang=&quot;shellscript&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;docker&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; pull acgetchell/cdt-plusplus&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span style=&quot;color: #A6E22E;&quot;&gt;docker&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; run&lt;/span&gt;&lt;span style=&quot;color: #AE81FF;&quot;&gt; -it --name&lt;/span&gt;&lt;span style=&quot;color: #E6DB74;&quot;&gt; cdt acgetchell/cdt-plusplus&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;From there, checkout &lt;code&gt;feature/catch2v3&lt;/code&gt; or &lt;code&gt;feature/doctest&lt;/code&gt;.&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#2&quot;&gt;2&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;Running &lt;code&gt;scripts/fast-build.sh&lt;/code&gt; (i.e. no tests) will work, but compiling/running tests with &lt;code&gt;scripts/build.sh&lt;/code&gt; fails.
+If you know why, &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/acgetchell/CDT-plusplus/pulls&quot;&gt;pull requests&lt;/a&gt; are welcome!&lt;/p&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;1&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;1&lt;/sup&gt;
+&lt;p&gt;The project uses &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/CGAL/cgal&quot;&gt;CGAL&lt;/a&gt; which uses &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.boost.org&quot;&gt;Boost&lt;/a&gt; and &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://eigen.tuxfamily.org/&quot;&gt;Eigen&lt;/a&gt;, those dependencies alone account for over a hundred libraries. You absolutely need
+a package manager like &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://vcpkg.io/en/index.html&quot;&gt;vcpkg&lt;/a&gt; to handle it sanely.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;2&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;2&lt;/sup&gt;
+&lt;p&gt;You&#39;ll need to obtain &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://pvs-studio.com/en/&quot;&gt;PVS-Studio&lt;/a&gt; on your own license.&lt;/p&gt;
+&lt;/div&gt;
+</description>
+      </item>
+    </channel>
+</rss>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+      <title>Adam&#39;s Entropy - geometry</title>
+      <link>https://www.adamgetchell.org</link>
+      <description>One particular random walk through life.</description>
+      <generator>Zola</generator>
+      <language>en</language>
+      <atom:link href="https://www.adamgetchell.org/tags/geometry/rss.xml" rel="self" type="application/rss+xml"/>
+      <lastBuildDate>Sat, 27 Dec 2025 15:10:20 -0800</lastBuildDate>
+      <item>
+          <title>Building Delaunay Triangulations</title>
+          <pubDate>Sat, 27 Dec 2025 15:10:20 -0800</pubDate>
+          <author>Unknown</author>
+          <link>https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/</link>
+          <guid>https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/</guid>
+          <description xml:base="https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/">&lt;p&gt;&lt;a href=&quot;https://www.adamgetchell.org/posts/designing-a-metropolis-class/&quot;&gt;Awhile ago&lt;/a&gt;, I started discussing the internals of a Metropolis class for &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://grokipedia.com/page/Markov_chain_Monte_Carlo&quot;&gt;MCMC&lt;/a&gt; sampling of ensembles
+produced by causal dynamical triangulations, a promising approach to quantum gravity that allows the use of computers. Well, since then I&#39;ve experienced
+a number of things:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.cgal.org/&quot;&gt;CGAL&lt;/a&gt; is an amazing library with decades of scholarship behind it. However, to make use of it &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/acgetchell/CDT-plusplus&quot;&gt;my implementation&lt;/a&gt; required over
+160 other C++ libraries, including heavyweight dependencies like &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.boost.org/&quot;&gt;Boost&lt;/a&gt; and &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://eigen.tuxfamily.org/dox/&quot;&gt;Eigen&lt;/a&gt;. I spent more time managing these dependencies than I
+did writing useful code to take advantage of CGAL&#39;s capabilities.&lt;/li&gt;
+&lt;li&gt;I also found that implementing the &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://doi.org/10.1016/S0195-6698(13)80080-7&quot;&gt;Pachner&lt;/a&gt; moves necessary for &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://arxiv.org/abs/hep-th/0105267&quot;&gt;CDT&lt;/a&gt; was more difficult than I expected, and I alternated between making progress and getting stuck on various issues ranging from various library bugs, to &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/acgetchell/bistellar-flip/&quot;&gt;impedance mismatches&lt;/a&gt;, down to compiler-level issues.&lt;/li&gt;
+&lt;li&gt;Finally, I discovered that my particular use case for &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.cgal.org/&quot;&gt;CGAL&lt;/a&gt; involved millions of repeated re-triangulations that resulted in various memory leaks, segfaults, and other impossible-for-me-to-debug issues. (Ironically, just keeping my project up-to-date I filed many, &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/search?q=author%3Aacgetchell+is%3Aissue+cgal&amp;amp;type=issues&quot;&gt;many bug reports&lt;/a&gt; exposing issues not seen in usual test cases.)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;All of this finally tipped the balance from &quot;use these battle-tested libraries&quot; to &quot;roll my own implementation&quot;.&lt;/p&gt;
+&lt;p&gt;After this experience, I decided that I wanted:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A performant, memory and thread-safe language that allows me to do low-level things while managing complexity&lt;/li&gt;
+&lt;li&gt;Ideally with a functional programming paradigm to make reasoning about code easier&lt;/li&gt;
+&lt;li&gt;And a developer-friendly toolchain that makes things like &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://doc.rust-lang.org/cargo/&quot;&gt;dependency management&lt;/a&gt;, &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://doc.rust-lang.org/stable/clippy/index.html&quot;&gt;linting&lt;/a&gt;, &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://doc.rust-lang.org/book/ch11-01-writing-tests.html&quot;&gt;testing&lt;/a&gt;, and &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://doc.rust-lang.org/cargo/commands/cargo-doc.html&quot;&gt;documenting&lt;/a&gt; easy instead of a constant struggle&lt;/li&gt;
+&lt;li&gt;With a reasonable &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://crates.io/search?q=scientific%20computing&quot;&gt;ecosystem&lt;/a&gt; of libraries for numerical computing, linear algebra, and data visualization&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I chose &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.rust-lang.org/&quot;&gt;Rust&lt;/a&gt; 🦀.&lt;/p&gt;
+&lt;p&gt;(I considered &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://julialang.org/&quot;&gt;Julia&lt;/a&gt;, but ruled out garbage-collected languages, which also eliminates &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.python.org/&quot;&gt;Python&lt;/a&gt;, despite it&#39;s popularity in scientific computing.
+To be fair, I do use Python for tooling and data analysis, just not for performance-critical code.)&lt;/p&gt;
+&lt;p&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/acgetchell/CDT-plusplus&quot;&gt;This project&lt;/a&gt; has already progressed through numerous iterations and languages.
+The &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://arxiv.org/pdf/1110.6875&quot;&gt;first implementation&lt;/a&gt; I started working with was in &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.sbcl.org&quot;&gt;Lisp&lt;/a&gt;; from there I attempted to port it to &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://clojure.org/&quot;&gt;Clojure&lt;/a&gt; and then &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://fsharp.org/&quot;&gt;F#&lt;/a&gt; before finding &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.cgal.org/&quot;&gt;CGAL&lt;/a&gt; and setting on a full re-write in &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.open-std.org/jtc1/sc22/wg21/&quot;&gt;C++&lt;/a&gt;. That, in turn, led to many years of struggle.&lt;/p&gt;
+&lt;p&gt;So, I started afresh with the building blocks&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#1&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;: implement a Delaunay triangulation library for Rust, using CGAL as a
+reference implementation, with only the functionality I needed for &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://arxiv.org/abs/hep-th/0105267&quot;&gt;CDT&lt;/a&gt;. Originally this library was called &lt;code&gt;d-delaunay&lt;/code&gt;, but then I found the
+maintainer of the &lt;code&gt;delaunay&lt;/code&gt; crate and after a brief discussion he agreed to transfer ownership to me. So now I&#39;ve expanded the goals of the new crate to
+also be useful for the original users. Along the way I completed a &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://letsgetrusty.com&quot;&gt;Rust bootcamp&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Then AI came along and turbocharged my development efficiency. (In fact, there were so many game-changing moments that I was convinced to pursue further research and studies, but that&#39;s the topic for another post. 🙂)&lt;/p&gt;
+&lt;p&gt;I have been able to rapidly iterate on the implementation. I have a much better understanding and appreciation for the algorithms in general and CGAL&#39;s
+design decisions in particular. And I have mostly followed CGAL&#39;s design, with a few guiding principles:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Don&#39;t Repeat Yourself (DRY) - I ❤️ 🦀 macros!&lt;/li&gt;
+&lt;li&gt;You Ain&#39;t Gonna Need It (YAGNI) - Only implement what is necessary, when it is necessary.&lt;/li&gt;
+&lt;li&gt;Idiomatic Rust - I hope that using this crate will feel natural to Rustaceans.&lt;/li&gt;
+&lt;li&gt;Performance &amp;amp; Memory Safety - This needs to be both fast and accurate. My &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/acgetchell/causal-dynamical-triangulations&quot;&gt;CDT use case&lt;/a&gt; will re-triangulate millions of times per simulation. I ❤️ 🦀 error handling!&lt;/li&gt;
+&lt;li&gt;Reproducibility &amp;amp; Accuracy - Floating point errors are the bane of computational geometry. The library needs to be tested against and handle a wide
+range of edge cases. I ❤️ &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://crates.io/crates/proptest&quot;&gt;Property-Based Testing&lt;/a&gt;! (And &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://model-checking.github.io/kani/&quot;&gt;Kani&lt;/a&gt; is a stretch goal for formal verification of critical algorithms.)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;So, after a few years of intermittent work, I present to you &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://crates.io/crates/delaunay&quot;&gt;delaunay&lt;/a&gt; 📦!&lt;/p&gt;
+&lt;p&gt;It&#39;s still a work in progress, but I am excited about the how far I&#39;ve come. You can see what&#39;s been done in the &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/acgetchell/delaunay/blob/main/CHANGELOG.md&quot;&gt;CHANGELOG.md&lt;/a&gt; &lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#2&quot;&gt;2&lt;/a&gt;&lt;/sup&gt;, as well as what I&#39;m
+still planning to do in the &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/acgetchell/delaunay/issues&quot;&gt;issues&lt;/a&gt; and &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://github.com/acgetchell/delaunay/tree/main/docs&quot;&gt;documentation&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I look forward to sharing more about it in future posts!&lt;/p&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;1&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;1&lt;/sup&gt;
+&lt;p&gt;Said building blocks expanded to include fast linear algebra, which I started off by using &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://crates.io/crates/nalgebra&quot;&gt;nalgebra&lt;/a&gt;, but then after testing wrote my own minimal
+&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://crates.io/crates/la-stack&quot;&gt;stack-based linear algebra library&lt;/a&gt; optimized for small dimensions.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;footnote-definition&quot; id=&quot;2&quot;&gt;&lt;sup class=&quot;footnote-definition-label&quot;&gt;2&lt;/sup&gt;
+&lt;p&gt;Generating these automatically from commits led to another Python side quest, which I hope to publish on PyPI.&lt;/p&gt;
+&lt;/div&gt;
+</description>
+      </item>
+    </channel>
+</rss>

@@ -1,31 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1" name="viewport" />
   <meta content="#ffffff" name="theme-color" />
   <meta content="#da532c" name="msapplication-TileColor" />
-
   
-  
-  
-  
+  <link rel="alternate" type="application/rss+xml" title="Adam&#39;s Entropy" href="https://www.adamgetchell.org/rss.xml" />
+  <link rel="alternate" type="application/atom+xml" title="Adam&#39;s Entropy" href="https://www.adamgetchell.org/atom.xml" />
   
 
   
+  
+  
+  
+  
 
   
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.1/css/academicons.min.css" integrity="sha384-FIue+PI4SsI9XfHCz8dBLg33b0c1fMJgNU3X//L26FYbGnlSEfWmNT7zgWc2N9b6" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css" integrity="sha256-AbA177XfpSnFEvgpYu1jMygiLabzPCJCRIBtR5jGc0k=" crossorigin="anonymous">
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.6/css/academicons.min.css" integrity="sha384-IAnhEDrYZnLsYcVzowpizdxXTHFovW5/CkZObGfY2QuaCKaQpvLCjj45LGb4Q/yE" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css" integrity="sha384-qrALq7+6jBOZIQsNnT6xGkMDru64qD6uTlDra39xrt2SoXl4pO3FX6Roz/RpR/BS" crossorigin="anonymous">
   <link href="https://www.adamgetchell.org/deep-thought.css" rel="stylesheet" />
   
   
 
   <title>
     
-Adam&#x27;s Entropy | Projects
+Adam&#39;s Entropy | Projects
 
   </title>
 
@@ -34,12 +38,17 @@ Adam&#x27;s Entropy | Projects
   
 
   
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/katex.min.css" integrity="sha384-BEr4uE5jhhMZajMxrUuiDsUH3oYU4Sa5CAHJFgwRcgDPPGPQYWen85GahgSWzGOr" crossorigin="anonymous">
+  <style>
+    /* Keep wide equations scrollable inside the article, including their left edge. */
+    .katex-display { overflow-x: auto; padding-block: 0.5em; }
+    .katex-display > .katex { min-width: max-content; }
+  </style>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/katex.min.js" integrity="sha384-XiaKOUE+Icv8TQR/khDY2VqGlKBvSNShT4Fj7d5e+K0XvRjP1jhIpNN18oG+Vvd/" crossorigin="anonymous"></script>
 
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/mathtex-script-type.min.js" integrity="sha384-jiBVvJ8NGGj5n7kJaiWwWp9AjC+Yh8rhZY3GtAX8yU28azcLgoRo4oukO87g7zDT" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/contrib/mathtex-script-type.min.js" integrity="sha384-W8gaN87yMtPe/iAcxlyIDA8OVOzZvVD4c/HEE6QHhIyo8yHnVSXLzzy+eNWwpivm" crossorigin="anonymous"></script>
   
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/contrib/auto-render.min.js" integrity="sha384-EuueiR9dKnqzLXvC6pAUEt3tJ1tkTlO97f7N3Ce89pwD4ImNXZ4caczsLvoGyxPi" crossorigin="anonymous"></script>
   
   
 </head>
@@ -48,12 +57,13 @@ Adam&#x27;s Entropy | Projects
   <nav aria-label="section navigation" class="navbar is-light" role="navigation">
     <div class="container">
       <div class="navbar-brand">
-        <a class="navbar-item is-size-5 has-text-weight-bold" href="https:&#x2F;&#x2F;www.adamgetchell.org">Adam&#x27;s Entropy</a>
-        <a aria-expanded="false" aria-label="menu" class="navbar-burger burger" data-target="navMenu" role="button">
+        <a class="navbar-item is-size-5 has-text-weight-bold" href="https://www.adamgetchell.org">Adam&#39;s Entropy</a>
+        <button type="button" aria-expanded="false" aria-label="menu" class="navbar-burger" aria-controls="navMenu">
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
-        </a>
+          <span aria-hidden="true"></span>
+        </button>
       </div>
       <div class="navbar-menu" id="navMenu">
         <div class="navbar-end has-text-centered">
@@ -62,89 +72,43 @@ Adam&#x27;s Entropy | Projects
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;about">
+          <a class="navbar-item has-text-weight-semibold" href="/about">
             About
           </a>
           
           
           
-          
-            
-            
-            
-              
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;">
+          <a class="navbar-item has-text-weight-semibold" href="/">
             Home
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;papers">
+          <a class="navbar-item has-text-weight-semibold" href="/papers">
             Papers
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;posts">
+          <a class="navbar-item has-text-weight-semibold" href="/posts">
             Posts
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-              
-            
-          
-          <a class="navbar-item has-text-weight-semibold is-active" href="&#x2F;projects">
+          <a class="navbar-item has-text-weight-semibold is-active" href="/projects">
             Projects
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;tags">
+          <a class="navbar-item has-text-weight-semibold" href="/tags">
             Tags
           </a>
           
           
           
-          <a class="navbar-item" id="nav-search" title="Search" data-target="#search-modal">
+          <a class="navbar-item" id="nav-search" title="Search" href="https://www.adamgetchell.org/search/">
             <span class="icon">
               <i class="fas fa-search"></i>
             </span>
@@ -186,6 +150,14 @@ Adam&#x27;s Entropy | Projects
   <span><time datetime="2025-12-25T00:00:00-08:00">December 25, 2025</time></span>
 </span>
 
+              
+              <div class="icon-text has-text-grey">
+                <span class="icon" aria-hidden="true">
+                  <i class="fas fa-clock-rotate-left"></i>
+                </span>
+                <span>Last updated <time datetime="2026-12-30">December 30, 2026</time></span>
+              </div>
+              
             </div>
             <div class="column is-4 has-text-right-desktop">
               
@@ -197,7 +169,7 @@ Adam&#x27;s Entropy | Projects
   <span class="icon">
     <i class="fas fa-pencil-alt"></i>
   </span>
-  <span>79 words</span>
+  <span>124 words</span>
 </span>
 
             </div>
@@ -209,9 +181,11 @@ Adam&#x27;s Entropy | Projects
             <p>Some projects I'm involved with.</p>
 <h2 id="personal">Personal</h2>
 <ul>
-<li><a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/CDT-plusplus">CDT-plusplus</a> — Quantize spacetime on your laptop: a C++ implementation of Causal Dynamical Triangulations (CDT).</li>
-<li><a rel="noopener nofollow noreferrer" target="_blank" href="https://crates.io/crates/delaunay">delaunay</a> — D-dimensional Delaunay triangulations in Rust, inspired by CGAL.</li>
-<li><a rel="noopener nofollow noreferrer" target="_blank" href="https://crates.io/crates/la-stack/">la-stack</a> — Fast, stack-allocated linear algebra for fixed dimensions in Rust.</li>
+<li><a rel="noopener nofollow noreferrer external" target="_blank" href="https://crates.io/crates/causal-triangulations">causal-triangulations</a> — Quantum gravity simulations in 1+1 dimensions using Causal Dynamical Triangulations in Rust.</li>
+<li><a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/CDT-plusplus">CDT-plusplus</a> — Quantize spacetime on your laptop: a C++ implementation of Causal Dynamical Triangulations (CDT).</li>
+<li><a rel="noopener nofollow noreferrer external" target="_blank" href="https://crates.io/crates/delaunay">delaunay</a> — D-dimensional Delaunay triangulations in Rust, inspired by CGAL.</li>
+<li><a rel="noopener nofollow noreferrer external" target="_blank" href="https://crates.io/crates/la-stack/">la-stack</a> — Fast, stack-allocated linear algebra for fixed dimensions in Rust.</li>
+<li><a rel="noopener nofollow noreferrer external" target="_blank" href="https://crates.io/crates/markov-chain-monte-carlo">markov-chain-monte-carlo</a> — Metropolis-Hastings sampling in Rust for models ranging from spin systems to spacetime triangulations.</li>
 </ul>
 <h2 id="uc-davis">UC Davis</h2>
 <ul>
@@ -228,6 +202,8 @@ Adam&#x27;s Entropy | Projects
 
 
   
+
+  
   <section class="modal" id="search-modal">
     <div class="modal-background"></div>
     <div class="modal-card">
@@ -235,14 +211,16 @@ Adam&#x27;s Entropy | Projects
         <p class="modal-card-title">Search</p>
       </header>
       <section class="modal-card-body">
-        <div class="field mb-2">
-          <div class="control">
-            <input class="input" id="search" placeholder="Search this website." type="search" />
-          </div>
-        </div>
-        <div class="search-results">
-          <div class="search-results__items"></div>
-        </div>
+        
+  <div class="field mb-2">
+    <div class="control">
+      <input class="input" id="search" aria-label="Search" placeholder="Search this website." type="search" />
+    </div>
+  </div>
+  <div class="search-results">
+    <div class="search-results__items" aria-live="polite"></div>
+  </div>
+  
       </section>
     </div>
     <button aria-label="close" class="modal-close is-large"></button>

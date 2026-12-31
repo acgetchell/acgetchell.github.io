@@ -1,31 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1" name="viewport" />
   <meta content="#ffffff" name="theme-color" />
   <meta content="#da532c" name="msapplication-TileColor" />
-
   
-  
-  
-  
+  <link rel="alternate" type="application/rss+xml" title="Adam&#39;s Entropy" href="https://www.adamgetchell.org/rss.xml" />
+  <link rel="alternate" type="application/atom+xml" title="Adam&#39;s Entropy" href="https://www.adamgetchell.org/atom.xml" />
   
 
   
+  
+  
+  
+  
 
   
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.1/css/academicons.min.css" integrity="sha384-FIue+PI4SsI9XfHCz8dBLg33b0c1fMJgNU3X//L26FYbGnlSEfWmNT7zgWc2N9b6" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css" integrity="sha256-AbA177XfpSnFEvgpYu1jMygiLabzPCJCRIBtR5jGc0k=" crossorigin="anonymous">
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.6/css/academicons.min.css" integrity="sha384-IAnhEDrYZnLsYcVzowpizdxXTHFovW5/CkZObGfY2QuaCKaQpvLCjj45LGb4Q/yE" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css" integrity="sha384-qrALq7+6jBOZIQsNnT6xGkMDru64qD6uTlDra39xrt2SoXl4pO3FX6Roz/RpR/BS" crossorigin="anonymous">
   <link href="https://www.adamgetchell.org/deep-thought.css" rel="stylesheet" />
   
   
 
   <title>
     
-Adam&#x27;s Entropy | A Tale of Two Test Frameworks
+Adam&#39;s Entropy | A Tale of Two Test Frameworks
 
   </title>
 
@@ -34,12 +38,17 @@ Adam&#x27;s Entropy | A Tale of Two Test Frameworks
   
 
   
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/katex.min.css" integrity="sha384-BEr4uE5jhhMZajMxrUuiDsUH3oYU4Sa5CAHJFgwRcgDPPGPQYWen85GahgSWzGOr" crossorigin="anonymous">
+  <style>
+    /* Keep wide equations scrollable inside the article, including their left edge. */
+    .katex-display { overflow-x: auto; padding-block: 0.5em; }
+    .katex-display > .katex { min-width: max-content; }
+  </style>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/katex.min.js" integrity="sha384-XiaKOUE+Icv8TQR/khDY2VqGlKBvSNShT4Fj7d5e+K0XvRjP1jhIpNN18oG+Vvd/" crossorigin="anonymous"></script>
 
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/mathtex-script-type.min.js" integrity="sha384-jiBVvJ8NGGj5n7kJaiWwWp9AjC+Yh8rhZY3GtAX8yU28azcLgoRo4oukO87g7zDT" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/contrib/mathtex-script-type.min.js" integrity="sha384-W8gaN87yMtPe/iAcxlyIDA8OVOzZvVD4c/HEE6QHhIyo8yHnVSXLzzy+eNWwpivm" crossorigin="anonymous"></script>
   
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/contrib/auto-render.min.js" integrity="sha384-EuueiR9dKnqzLXvC6pAUEt3tJ1tkTlO97f7N3Ce89pwD4ImNXZ4caczsLvoGyxPi" crossorigin="anonymous"></script>
   
   
 </head>
@@ -48,12 +57,13 @@ Adam&#x27;s Entropy | A Tale of Two Test Frameworks
   <nav aria-label="section navigation" class="navbar is-light" role="navigation">
     <div class="container">
       <div class="navbar-brand">
-        <a class="navbar-item is-size-5 has-text-weight-bold" href="https:&#x2F;&#x2F;www.adamgetchell.org">Adam&#x27;s Entropy</a>
-        <a aria-expanded="false" aria-label="menu" class="navbar-burger burger" data-target="navMenu" role="button">
+        <a class="navbar-item is-size-5 has-text-weight-bold" href="https://www.adamgetchell.org">Adam&#39;s Entropy</a>
+        <button type="button" aria-expanded="false" aria-label="menu" class="navbar-burger" aria-controls="navMenu">
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
-        </a>
+          <span aria-hidden="true"></span>
+        </button>
       </div>
       <div class="navbar-menu" id="navMenu">
         <div class="navbar-end has-text-centered">
@@ -62,89 +72,43 @@ Adam&#x27;s Entropy | A Tale of Two Test Frameworks
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;about">
+          <a class="navbar-item has-text-weight-semibold" href="/about">
             About
           </a>
           
           
           
-          
-            
-            
-            
-              
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;">
+          <a class="navbar-item has-text-weight-semibold" href="/">
             Home
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;papers">
+          <a class="navbar-item has-text-weight-semibold" href="/papers">
             Papers
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-              
-            
-          
-          <a class="navbar-item has-text-weight-semibold is-active" href="&#x2F;posts">
+          <a class="navbar-item has-text-weight-semibold is-active" href="/posts">
             Posts
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;projects">
+          <a class="navbar-item has-text-weight-semibold" href="/projects">
             Projects
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;tags">
+          <a class="navbar-item has-text-weight-semibold" href="/tags">
             Tags
           </a>
           
           
           
-          <a class="navbar-item" id="nav-search" title="Search" data-target="#search-modal">
+          <a class="navbar-item" id="nav-search" title="Search" href="https://www.adamgetchell.org/search/">
             <span class="icon">
               <i class="fas fa-search"></i>
             </span>
@@ -186,6 +150,7 @@ Adam&#x27;s Entropy | A Tale of Two Test Frameworks
   <span><time datetime="2022-05-20T12:57:43-07:00">May 20, 2022</time></span>
 </span>
 
+              
             </div>
             <div class="column is-4 has-text-right-desktop">
               
@@ -197,7 +162,7 @@ Adam&#x27;s Entropy | A Tale of Two Test Frameworks
   <span class="icon">
     <i class="fas fa-pencil-alt"></i>
   </span>
-  <span>530 words</span>
+  <span>528 words</span>
 </span>
 
             </div>
@@ -209,45 +174,35 @@ Adam&#x27;s Entropy | A Tale of Two Test Frameworks
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/catch2/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>catch2</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/cpp/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>cpp</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/doctest/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>doctest</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/googletest/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>googletest</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/testing/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>testing</span>
     </span>
   </a>
@@ -258,106 +213,101 @@ Adam&#x27;s Entropy | A Tale of Two Test Frameworks
             </div>
           </div>
           <div class="content mt-2">
-            <p>As I've mentioned earlier, I'm writing some <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.adamgetchell.org/CDT-plusplus/">scientific code</a> that needs to be accurate and fast.</p>
+            <p>As I've mentioned earlier, I'm writing some <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.adamgetchell.org/CDT-plusplus/">scientific code</a> that needs to be accurate and fast.</p>
 <blockquote>
 <p>That is, some entity other than me should check for inevitable errors.</p>
 </blockquote>
-<p>So I started Test Driven Development using <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/google/googletest">GoogleTest</a>. Then I saw Behavior Driven Development (<a rel="noopener nofollow noreferrer" target="_blank" href="https://cucumber.io/docs/gherkin/reference/">BDD</a>) and switched to <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/catchorg/Catch2">Catch2</a>.</p>
+<p>So I started Test Driven Development using <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/google/googletest">GoogleTest</a>. Then I saw Behavior Driven Development (<a rel="noopener nofollow noreferrer external" target="_blank" href="https://cucumber.io/docs/gherkin/reference/">BDD</a>) and switched to <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/catchorg/Catch2">Catch2</a>.</p>
 <blockquote>
 <p>This was a bit of a headache, as I had to essentially rewrite tests from scratch, but I learned to write better tests.</p>
 </blockquote>
 <p>That went well, but when I had a few folks look over the code, they noted the difficulty of getting the stack up and running<sup class="footnote-reference"><a href="#1">1</a></sup>.</p>
 <blockquote>
-<p>Also, <a rel="noopener nofollow noreferrer" target="_blank" href="https://gcc.gnu.org">gcc</a> started not being able to compile the project with tests enabled, which you can check by running on Docker, as given below.</p>
+<p>Also, <a rel="noopener nofollow noreferrer external" target="_blank" href="https://gcc.gnu.org">gcc</a> started not being able to compile the project with tests enabled, which you can check by running on Docker, as given below.</p>
 </blockquote>
-<p>So I looked around again, and found <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/doctest/doctest">doctest</a>, which was based on <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/catchorg/Catch2">Catch2</a> but offered <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/doctest/doctest/blob/master/doc/markdown/benchmarks.md">much faster compile times</a> and the model of
+<p>So I looked around again, and found <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/doctest/doctest">doctest</a>, which was based on <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/catchorg/Catch2">Catch2</a> but offered <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/doctest/doctest/blob/master/doc/markdown/benchmarks.md">much faster compile times</a> and the model of
 including tests right into the code (although I opted to keep them separate, for now). Around this time I'd asked someone else to look at a few things in my project, so
 it seemed like a good time to try it out.</p>
-<p>Then Catch2 dropped the long awaited <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/catchorg/Catch2/blob/devel/docs/release-notes.md">v3</a>, so --</p>
+<p>Then Catch2 dropped the long awaited <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/catchorg/Catch2/blob/devel/docs/release-notes.md">v3</a>, so --</p>
 <blockquote>
 <p>Yep, let's compare.</p>
 </blockquote>
-<p>It turns out that much of the migration work I did from <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/catchorg/Catch2">Catch2</a> -&gt; <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/doctest/doctest">doctest</a> was also necessary for Catch2 v2 -&gt; Catch2 v3.</p>
-<p>So now I have <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/CDT-plusplus/tree/feature/doctest">features/doctest</a> and <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/CDT-plusplus/tree/feature/catch2v3">features/catch2v3</a> for side-by-side comparison.</p>
-<p>Right away, I noticed that <a rel="noopener nofollow noreferrer" target="_blank" href="https://releases.llvm.org/13.0.0/tools/clang/tools/extra/docs/ReleaseNotes.html">clang-tidy</a> does not like <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/doctest/doctest">doctest</a>:</p>
-<pre data-lang="bash" class="language-bash "><code class="language-bash" data-lang="bash">adam@hapkido ~ $ clang-tidy --version
-Homebrew LLVM version 13.0.1
-  Optimized build.
-  Default target: arm64-apple-darwin21.5.0
-  Host CPU: cyclone
-</code></pre>
-<p>(<em>Full <a rel="noopener nofollow noreferrer" target="_blank" href="https://gist.github.com/acgetchell/b1931e063ddfde033dd5702ee42d632f#file-doctest-clang-tidy">doctest clang-tidy output</a>:</em>)</p>
-<pre data-lang="bash" class="language-bash "><code class="language-bash" data-lang="bash">adam@hapkido ~&#x2F;projects&#x2F;CDT-plusplus (develop) $ git checkout feature&#x2F;doctest
-Switched to branch &#x27;feature&#x2F;doctest&#x27;
-Your branch is up to date with &#x27;origin&#x2F;feature&#x2F;doctest&#x27;.
-adam@hapkido ~&#x2F;projects&#x2F;CDT-plusplus (feature&#x2F;doctest) $ cd scripts&#x2F;
-adam@hapkido ~&#x2F;projects&#x2F;CDT-plusplus&#x2F;scripts (feature&#x2F;doctest) $ .&#x2F;clang-tidy.sh
-
-... elided ...
-
--- Build files have been written to: &#x2F;Users&#x2F;adam&#x2F;projects&#x2F;CDT-plusplus&#x2F;build
-[2&#x2F;26] Building CXX object tests&#x2F;CMakeFiles&#x2F;CDT_test.dir&#x2F;Settings_test.cpp.o
-&#x2F;Users&#x2F;adam&#x2F;projects&#x2F;CDT-plusplus&#x2F;tests&#x2F;Settings_test.cpp:19:1: warning: initialization of &#x27;DOCTEST_ANON_VAR_3&#x27; with static storage duration may throw an exception that cannot be caught [cert-err58-cpp]
-SCENARIO(&quot;Check settings&quot; * doctest::may_fail())
-^
-&#x2F;Users&#x2F;adam&#x2F;projects&#x2F;CDT-plusplus&#x2F;vcpkg_installed&#x2F;arm64-osx&#x2F;include&#x2F;doctest&#x2F;doctest.h:2800:24: note: expanded from macro &#x27;SCENARIO&#x27;
-#define SCENARIO(name) DOCTEST_SCENARIO(name)
-                       ^
-&#x2F;Users&#x2F;adam&#x2F;projects&#x2F;CDT-plusplus&#x2F;vcpkg_installed&#x2F;arm64-osx&#x2F;include&#x2F;doctest&#x2F;doctest.h:2716:32: note: expanded from macro &#x27;DOCTEST_SCENARIO&#x27;
-#define DOCTEST_SCENARIO(name) DOCTEST_TEST_CASE(&quot;  Scenario: &quot; name)
-                               ^
-&#x2F;Users&#x2F;adam&#x2F;projects&#x2F;CDT-plusplus&#x2F;vcpkg_installed&#x2F;arm64-osx&#x2F;include&#x2F;doctest&#x2F;doctest.h:2012:5: note: expanded from macro &#x27;DOCTEST_TEST_CASE&#x27;
-    DOCTEST_CREATE_AND_REGISTER_FUNCTION(DOCTEST_ANONYMOUS(DOCTEST_ANON_FUNC_), decorators)
-    ^
-note: (skipping 3 expansions in backtrace; use -fmacro-backtrace-limit=0 to see all)
-&#x2F;Users&#x2F;adam&#x2F;projects&#x2F;CDT-plusplus&#x2F;vcpkg_installed&#x2F;arm64-osx&#x2F;include&#x2F;doctest&#x2F;doctest.h:365:29: note: expanded from macro &#x27;DOCTEST_CAT&#x27;
-#define DOCTEST_CAT(s1, s2) DOCTEST_CAT_IMPL(s1, s2)
-                            ^
-&#x2F;Users&#x2F;adam&#x2F;projects&#x2F;CDT-plusplus&#x2F;vcpkg_installed&#x2F;arm64-osx&#x2F;include&#x2F;doctest&#x2F;doctest.h:364:34: note: expanded from macro &#x27;DOCTEST_CAT_IMPL&#x27;
-#define DOCTEST_CAT_IMPL(s1, s2) s1##s2
-                                 ^
-note: expanded from here
-&#x2F;Users&#x2F;adam&#x2F;projects&#x2F;CDT-plusplus&#x2F;vcpkg_installed&#x2F;arm64-osx&#x2F;include&#x2F;doctest&#x2F;doctest.h:1438:9: note: possibly throwing constructor declared here
-        TestCase(funcType test, const char* file, unsigned line, const TestSuite&amp; test_suite,
-
-... etc ...
-</code></pre>
-<p>However, it does swimmingly with <a rel="noopener nofollow noreferrer" target="_blank" href="https://pvs-studio.com/en/">PVS-Studio</a>:</p>
+<p>It turns out that much of the migration work I did from <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/catchorg/Catch2">Catch2</a> -&gt; <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/doctest/doctest">doctest</a> was also necessary for Catch2 v2 -&gt; Catch2 v3.</p>
+<p>So now I have <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/CDT-plusplus/tree/5f37c325a5d6a1c1c16baffe3ab250565739d4f6">features/doctest</a> and <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/CDT-plusplus/tree/6a934ed16423121ee129111e748272f9e5b8f55e">features/catch2v3</a> for side-by-side comparison.</p>
+<p>Right away, I noticed that <a rel="noopener nofollow noreferrer external" target="_blank" href="https://releases.llvm.org/13.0.0/tools/clang/tools/extra/docs/ReleaseNotes.html">clang-tidy</a> does not like <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/doctest/doctest">doctest</a>:</p>
+<pre class="giallo" style="color: #F8F8F2; background-color: #272822;" ><code data-lang="shellscript"><span class="giallo-l"><span style="color: #A6E22E;">adam@hapkido</span><span style="color: #E6DB74;"> ~</span><span> $</span><span style="color: #E6DB74;"> clang-tidy</span><span style="color: #AE81FF;"> --version</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">Homebrew</span><span style="color: #E6DB74;"> LLVM version</span><span style="color: #AE81FF;"> 13.0.1</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">  Optimized</span><span style="color: #E6DB74;"> build.</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">  Default</span><span style="color: #E6DB74;"> target: arm64-apple-darwin21.5.0</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">  Host</span><span style="color: #E6DB74;"> CPU: cyclone</span></span></code></pre>
+<p>(<em>Full <a rel="noopener nofollow noreferrer external" target="_blank" href="https://gist.github.com/acgetchell/b1931e063ddfde033dd5702ee42d632f#file-doctest-clang-tidy">doctest clang-tidy output</a>:</em>)</p>
+<pre class="giallo" style="color: #F8F8F2; background-color: #272822;" ><code data-lang="shellscript"><span class="giallo-l"><span style="color: #A6E22E;">adam@hapkido</span><span style="color: #E6DB74;"> ~/projects/CDT-plusplus</span><span> (develop) $ git checkout feature/doctest</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">Switched</span><span style="color: #E6DB74;"> to branch &#39;feature/doctest&#39;</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">Your</span><span style="color: #E6DB74;"> branch is up to date with &#39;origin/feature/doctest&#39;.</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">adam@hapkido</span><span style="color: #E6DB74;"> ~/projects/CDT-plusplus</span><span> (feature/doctest) $ cd scripts/</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">adam@hapkido</span><span style="color: #E6DB74;"> ~/projects/CDT-plusplus/scripts</span><span> (feature/doctest) $ ./clang-tidy.sh</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #66D9EF;">...</span><span style="color: #E6DB74;"> elided ...</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #A6E22E;">--</span><span style="color: #E6DB74;"> Build files have been written to: /Users/adam/projects/CDT-plusplus/build</span></span>
+<span class="giallo-l"><span>[2/26] Building CXX object tests/CMakeFiles/CDT_test.dir/Settings_test.cpp.o</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">/Users/adam/projects/CDT-plusplus/tests/Settings_test.cpp:19:1:</span><span style="color: #E6DB74;"> warning: initialization of &#39;DOCTEST_ANON_VAR_3&#39; with static storage duration may throw an exception that cannot be caught</span><span> [cert-err58-cpp]</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">SCENARIO(&quot;Check settings&quot;</span><span style="color: #FD971F;"> *</span><span style="color: #E6DB74;"> doctest::may_fail</span><span>())</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">^</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:2800:24:</span><span style="color: #E6DB74;"> note: expanded from macro &#39;SCENARIO&#39;</span></span>
+<span class="giallo-l"><span style="color: #88846F;">#define SCENARIO(name) DOCTEST_SCENARIO(name)</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">                       ^</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:2716:32:</span><span style="color: #E6DB74;"> note: expanded from macro &#39;DOCTEST_SCENARIO&#39;</span></span>
+<span class="giallo-l"><span style="color: #88846F;">#define DOCTEST_SCENARIO(name) DOCTEST_TEST_CASE(&quot;  Scenario: &quot; name)</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">                               ^</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:2012:5:</span><span style="color: #E6DB74;"> note: expanded from macro &#39;DOCTEST_TEST_CASE&#39;</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">    DOCTEST_CREATE_AND_REGISTER_FUNCTION(DOCTEST_ANONYMOUS(DOCTEST_ANON_FUNC_</span><span>), decorators)</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">    ^</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">note:</span><span> (skipping</span><span style="color: #AE81FF;"> 3</span><span style="color: #E6DB74;"> expansions in backtrace</span><span>;</span><span style="color: #A6E22E;"> use</span><span style="color: #AE81FF;"> -fmacro-backtrace-limit=0</span><span style="color: #E6DB74;"> to see all</span><span>)</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:365:29:</span><span style="color: #E6DB74;"> note: expanded from macro &#39;DOCTEST_CAT&#39;</span></span>
+<span class="giallo-l"><span style="color: #88846F;">#define DOCTEST_CAT(s1, s2) DOCTEST_CAT_IMPL(s1, s2)</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">                            ^</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:364:34:</span><span style="color: #E6DB74;"> note: expanded from macro &#39;DOCTEST_CAT_IMPL&#39;</span></span>
+<span class="giallo-l"><span style="color: #88846F;">#define DOCTEST_CAT_IMPL(s1, s2) s1##s2</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">                                 ^</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">note:</span><span style="color: #E6DB74;"> expanded from here</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">/Users/adam/projects/CDT-plusplus/vcpkg_installed/arm64-osx/include/doctest/doctest.h:1438:9:</span><span style="color: #E6DB74;"> note: possibly throwing constructor declared here</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">        TestCase(funcType</span><span style="color: #E6DB74;"> test, const char</span><span style="color: #FD971F;">*</span><span style="color: #E6DB74;"> file, unsigned line, const TestSuite</span><span>&amp;</span><span style="color: #A6E22E;"> test_suite,</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #66D9EF;">...</span><span style="color: #E6DB74;"> etc ...</span></span></code></pre>
+<p>However, it does swimmingly with <a rel="noopener nofollow noreferrer external" target="_blank" href="https://pvs-studio.com/en/">PVS-Studio</a>:</p>
 <p><a href="/html/index-doctest.html">Results</a></p>
-<p>Now, let's switch to the <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/CDT-plusplus/tree/feature/catch2v3">features/catch2v3</a> branch:</p>
-<pre data-lang="bash" class="language-bash "><code class="language-bash" data-lang="bash">adam@hapkido ~&#x2F;projects&#x2F;CDT-plusplus (feature&#x2F;doctest) $ git checkout feature&#x2F;catch2v3
-Switched to branch &#x27;feature&#x2F;catch2v3&#x27;
-Your branch is up to date with &#x27;origin&#x2F;feature&#x2F;catch2v3&#x27;.
-</code></pre>
-<p>And run <a rel="noopener nofollow noreferrer" target="_blank" href="https://releases.llvm.org/13.0.0/tools/clang/tools/extra/docs/ReleaseNotes.html">clang-tidy</a>:</p>
-<pre data-lang="bash" class="language-bash "><code class="language-bash" data-lang="bash">... elided ...
-[13&#x2F;26] Building CXX object tests&#x2F;CMakeFiles&#x2F;CDT_test.dir&#x2F;Manifold_test.cpp.o
-&#x2F;Users&#x2F;adam&#x2F;projects&#x2F;CDT-plusplus&#x2F;tests&#x2F;Manifold_test.cpp:179:9: warning: &#x27;const auto manifold_type&#x27; can be declared as &#x27;const auto *const manifold_type&#x27; [readability-qualified-auto]
-        auto const  manifold_type = typeid(manifold.get_triangulation()).name();
-        ^~~~~~~~~~
-        const auto *const 
-
-... etc ...
-</code></pre>
-<p>It's pretty much clear of anything <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/catchorg/Catch2">Catch2</a>-related.</p>
-<p>However, the <a rel="noopener nofollow noreferrer" target="_blank" href="https://pvs-studio.com/en/">PVS-Studio</a> output is tragic.</p>
+<p>Now, let's switch to the <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/CDT-plusplus/tree/6a934ed16423121ee129111e748272f9e5b8f55e">features/catch2v3</a> branch:</p>
+<pre class="giallo" style="color: #F8F8F2; background-color: #272822;" ><code data-lang="shellscript"><span class="giallo-l"><span style="color: #A6E22E;">adam@hapkido</span><span style="color: #E6DB74;"> ~/projects/CDT-plusplus</span><span> (feature/doctest) $ git checkout feature/catch2v3</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">Switched</span><span style="color: #E6DB74;"> to branch &#39;feature/catch2v3&#39;</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">Your</span><span style="color: #E6DB74;"> branch is up to date with &#39;origin/feature/catch2v3&#39;.</span></span></code></pre>
+<p>And run <a rel="noopener nofollow noreferrer external" target="_blank" href="https://releases.llvm.org/13.0.0/tools/clang/tools/extra/docs/ReleaseNotes.html">clang-tidy</a>:</p>
+<pre class="giallo" style="color: #F8F8F2; background-color: #272822;" ><code data-lang="shellscript"><span class="giallo-l"><span style="color: #66D9EF;">...</span><span style="color: #E6DB74;"> elided ...</span></span>
+<span class="giallo-l"><span>[13/26] Building CXX object tests/CMakeFiles/CDT_test.dir/Manifold_test.cpp.o</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">/Users/adam/projects/CDT-plusplus/tests/Manifold_test.cpp:179:9:</span><span style="color: #E6DB74;"> warning: &#39;const auto manifold_type&#39; can be declared as &#39;const auto *const manifold_type&#39;</span><span> [readability-qualified-auto]</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">        auto</span><span style="color: #E6DB74;"> const  manifold_type = typeid</span><span>(</span><span style="color: #A6E22E;">manifold.get_triangulation</span><span>())</span><span style="color: #E6DB74;">.name</span><span>();</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">        ^~~~~~~~~~</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">        const</span><span style="color: #E6DB74;"> auto</span><span style="color: #FD971F;"> *</span><span style="color: #E6DB74;">const</span><span> </span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #66D9EF;">...</span><span style="color: #E6DB74;"> etc ...</span></span></code></pre>
+<p>It's pretty much clear of anything <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/catchorg/Catch2">Catch2</a>-related.</p>
+<p>However, the <a rel="noopener nofollow noreferrer external" target="_blank" href="https://pvs-studio.com/en/">PVS-Studio</a> output is tragic.</p>
 <p><a href="/html/index-catch2.html">Results</a></p>
 <p>Recall, these are the exact same tests!</p>
 <p>So, which one should I use going forward?</p>
-<p><a rel="noopener nofollow noreferrer" target="_blank" href="https://twitter.com/adamgetchell/status/1528791092748906496">Twitter Poll</a></p>
-<p>N.B. If you're curious, you can play around with this yourself via <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.docker.com">Docker</a>:</p>
-<pre data-lang="bash" class="language-bash "><code class="language-bash" data-lang="bash">docker pull acgetchell&#x2F;cdt-plusplus
-docker run -it --name cdt acgetchell&#x2F;cdt-plusplus
-</code></pre>
+<p><a rel="noopener nofollow noreferrer external" target="_blank" href="https://twitter.com/adamgetchell/status/1528791092748906496">Twitter Poll</a></p>
+<p>N.B. If you're curious, you can play around with this yourself via <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.docker.com">Docker</a>:</p>
+<pre class="giallo" style="color: #F8F8F2; background-color: #272822;" ><code data-lang="shellscript"><span class="giallo-l"><span style="color: #A6E22E;">docker</span><span style="color: #E6DB74;"> pull acgetchell/cdt-plusplus</span></span>
+<span class="giallo-l"><span style="color: #A6E22E;">docker</span><span style="color: #E6DB74;"> run</span><span style="color: #AE81FF;"> -it --name</span><span style="color: #E6DB74;"> cdt acgetchell/cdt-plusplus</span></span></code></pre>
 <p>From there, checkout <code>feature/catch2v3</code> or <code>feature/doctest</code>.<sup class="footnote-reference"><a href="#2">2</a></sup></p>
 <p>Running <code>scripts/fast-build.sh</code> (i.e. no tests) will work, but compiling/running tests with <code>scripts/build.sh</code> fails.
-If you know why, <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/CDT-plusplus/pulls">pull requests</a> are welcome!</p>
+If you know why, <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/CDT-plusplus/pulls">pull requests</a> are welcome!</p>
 <div class="footnote-definition" id="1"><sup class="footnote-definition-label">1</sup>
-<p>The project uses <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/CGAL/cgal">CGAL</a> which uses <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.boost.org">Boost</a> and <a rel="noopener nofollow noreferrer" target="_blank" href="https://eigen.tuxfamily.org/">Eigen</a>, those dependencies alone account for over a hundred libraries. You absolutely need
-a package manager like <a rel="noopener nofollow noreferrer" target="_blank" href="https://vcpkg.io/en/index.html">vcpkg</a> to handle it sanely.</p>
+<p>The project uses <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/CGAL/cgal">CGAL</a> which uses <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.boost.org">Boost</a> and <a rel="noopener nofollow noreferrer external" target="_blank" href="https://eigen.tuxfamily.org/">Eigen</a>, those dependencies alone account for over a hundred libraries. You absolutely need
+a package manager like <a rel="noopener nofollow noreferrer external" target="_blank" href="https://vcpkg.io/en/index.html">vcpkg</a> to handle it sanely.</p>
 </div>
 <div class="footnote-definition" id="2"><sup class="footnote-definition-label">2</sup>
-<p>You'll need to obtain <a rel="noopener nofollow noreferrer" target="_blank" href="https://pvs-studio.com/en/">PVS-Studio</a> on your own license.</p>
+<p>You'll need to obtain <a rel="noopener nofollow noreferrer external" target="_blank" href="https://pvs-studio.com/en/">PVS-Studio</a> on your own license.</p>
 </div>
 
           </div>
@@ -370,6 +320,8 @@ a package manager like <a rel="noopener nofollow noreferrer" target="_blank" hre
 
 
   
+
+  
   <section class="modal" id="search-modal">
     <div class="modal-background"></div>
     <div class="modal-card">
@@ -377,14 +329,16 @@ a package manager like <a rel="noopener nofollow noreferrer" target="_blank" hre
         <p class="modal-card-title">Search</p>
       </header>
       <section class="modal-card-body">
-        <div class="field mb-2">
-          <div class="control">
-            <input class="input" id="search" placeholder="Search this website." type="search" />
-          </div>
-        </div>
-        <div class="search-results">
-          <div class="search-results__items"></div>
-        </div>
+        
+  <div class="field mb-2">
+    <div class="control">
+      <input class="input" id="search" aria-label="Search" placeholder="Search this website." type="search" />
+    </div>
+  </div>
+  <div class="search-results">
+    <div class="search-results__items" aria-live="polite"></div>
+  </div>
+  
       </section>
     </div>
     <button aria-label="close" class="modal-close is-large"></button>
@@ -410,7 +364,7 @@ a package manager like <a rel="noopener nofollow noreferrer" target="_blank" hre
           
           
 <div class="level-item has-text-centered">
-  <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;www.adamgetchell.org&#x2F;posts&#x2F;designing-a-metropolis-class&#x2F;">
+  <a class="button is-black is-outlined" href="https://www.adamgetchell.org/posts/designing-a-metropolis-class/">
     
     <span class="icon mr-2">
       <i class="fas fa-arrow-circle-left"></i>
@@ -426,7 +380,7 @@ a package manager like <a rel="noopener nofollow noreferrer" target="_blank" hre
           
           
 <div class="level-item has-text-centered">
-  <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;www.adamgetchell.org&#x2F;posts&#x2F;2025-12-27-building-delaunay-triangulations&#x2F;">
+  <a class="button is-black is-outlined" href="https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/">
     
     Building Delaunay Triangulations
     

@@ -1,31 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1" name="viewport" />
   <meta content="#ffffff" name="theme-color" />
   <meta content="#da532c" name="msapplication-TileColor" />
-
   
-  
-  
-  
+  <link rel="alternate" type="application/rss+xml" title="Adam&#39;s Entropy" href="https://www.adamgetchell.org/rss.xml" />
+  <link rel="alternate" type="application/atom+xml" title="Adam&#39;s Entropy" href="https://www.adamgetchell.org/atom.xml" />
   
 
   
+  
+  
+  
+  
 
   
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.1/css/academicons.min.css" integrity="sha384-FIue+PI4SsI9XfHCz8dBLg33b0c1fMJgNU3X//L26FYbGnlSEfWmNT7zgWc2N9b6" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css" integrity="sha256-AbA177XfpSnFEvgpYu1jMygiLabzPCJCRIBtR5jGc0k=" crossorigin="anonymous">
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.6/css/academicons.min.css" integrity="sha384-IAnhEDrYZnLsYcVzowpizdxXTHFovW5/CkZObGfY2QuaCKaQpvLCjj45LGb4Q/yE" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css" integrity="sha384-qrALq7+6jBOZIQsNnT6xGkMDru64qD6uTlDra39xrt2SoXl4pO3FX6Roz/RpR/BS" crossorigin="anonymous">
   <link href="https://www.adamgetchell.org/deep-thought.css" rel="stylesheet" />
   
   
 
   <title>
     
-Adam&#x27;s Entropy | Secure, Verifiable, Public Identity
+Adam&#39;s Entropy | Secure, Verifiable, Public Identity
 
   </title>
 
@@ -34,12 +38,17 @@ Adam&#x27;s Entropy | Secure, Verifiable, Public Identity
   
 
   
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/katex.min.css" integrity="sha384-BEr4uE5jhhMZajMxrUuiDsUH3oYU4Sa5CAHJFgwRcgDPPGPQYWen85GahgSWzGOr" crossorigin="anonymous">
+  <style>
+    /* Keep wide equations scrollable inside the article, including their left edge. */
+    .katex-display { overflow-x: auto; padding-block: 0.5em; }
+    .katex-display > .katex { min-width: max-content; }
+  </style>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/katex.min.js" integrity="sha384-XiaKOUE+Icv8TQR/khDY2VqGlKBvSNShT4Fj7d5e+K0XvRjP1jhIpNN18oG+Vvd/" crossorigin="anonymous"></script>
 
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/mathtex-script-type.min.js" integrity="sha384-jiBVvJ8NGGj5n7kJaiWwWp9AjC+Yh8rhZY3GtAX8yU28azcLgoRo4oukO87g7zDT" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/contrib/mathtex-script-type.min.js" integrity="sha384-W8gaN87yMtPe/iAcxlyIDA8OVOzZvVD4c/HEE6QHhIyo8yHnVSXLzzy+eNWwpivm" crossorigin="anonymous"></script>
   
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/contrib/auto-render.min.js" integrity="sha384-EuueiR9dKnqzLXvC6pAUEt3tJ1tkTlO97f7N3Ce89pwD4ImNXZ4caczsLvoGyxPi" crossorigin="anonymous"></script>
   
   
 </head>
@@ -48,12 +57,13 @@ Adam&#x27;s Entropy | Secure, Verifiable, Public Identity
   <nav aria-label="section navigation" class="navbar is-light" role="navigation">
     <div class="container">
       <div class="navbar-brand">
-        <a class="navbar-item is-size-5 has-text-weight-bold" href="https:&#x2F;&#x2F;www.adamgetchell.org">Adam&#x27;s Entropy</a>
-        <a aria-expanded="false" aria-label="menu" class="navbar-burger burger" data-target="navMenu" role="button">
+        <a class="navbar-item is-size-5 has-text-weight-bold" href="https://www.adamgetchell.org">Adam&#39;s Entropy</a>
+        <button type="button" aria-expanded="false" aria-label="menu" class="navbar-burger" aria-controls="navMenu">
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
-        </a>
+          <span aria-hidden="true"></span>
+        </button>
       </div>
       <div class="navbar-menu" id="navMenu">
         <div class="navbar-end has-text-centered">
@@ -62,89 +72,43 @@ Adam&#x27;s Entropy | Secure, Verifiable, Public Identity
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;about">
+          <a class="navbar-item has-text-weight-semibold" href="/about">
             About
           </a>
           
           
           
-          
-            
-            
-            
-              
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;">
+          <a class="navbar-item has-text-weight-semibold" href="/">
             Home
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;papers">
+          <a class="navbar-item has-text-weight-semibold" href="/papers">
             Papers
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-              
-            
-          
-          <a class="navbar-item has-text-weight-semibold is-active" href="&#x2F;posts">
+          <a class="navbar-item has-text-weight-semibold is-active" href="/posts">
             Posts
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;projects">
+          <a class="navbar-item has-text-weight-semibold" href="/projects">
             Projects
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;tags">
+          <a class="navbar-item has-text-weight-semibold" href="/tags">
             Tags
           </a>
           
           
           
-          <a class="navbar-item" id="nav-search" title="Search" data-target="#search-modal">
+          <a class="navbar-item" id="nav-search" title="Search" href="https://www.adamgetchell.org/search/">
             <span class="icon">
               <i class="fas fa-search"></i>
             </span>
@@ -186,6 +150,14 @@ Adam&#x27;s Entropy | Secure, Verifiable, Public Identity
   <span><time datetime="2016-08-12">August 12, 2016</time></span>
 </span>
 
+              
+              <div class="icon-text has-text-grey">
+                <span class="icon" aria-hidden="true">
+                  <i class="fas fa-clock-rotate-left"></i>
+                </span>
+                <span>Last updated <time datetime="2016-08-15">August 15, 2016</time></span>
+              </div>
+              
             </div>
             <div class="column is-4 has-text-right-desktop">
               
@@ -193,7 +165,7 @@ Adam&#x27;s Entropy | Secure, Verifiable, Public Identity
   <span class="icon">
     <i class="far fa-clock"></i>
   </span>
-  <span>7 min,</span>
+  <span>6 min,</span>
   <span class="icon">
     <i class="fas fa-pencil-alt"></i>
   </span>
@@ -209,63 +181,49 @@ Adam&#x27;s Entropy | Secure, Verifiable, Public Identity
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/cloudflare/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>cloudflare</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/github/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>github</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/joker/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>joker</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/keybase/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>keybase</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/prismbreak/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>prismbreak</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/protonmail/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>protonmail</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/security/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>security</span>
     </span>
   </a>
@@ -278,40 +236,40 @@ Adam&#x27;s Entropy | Secure, Verifiable, Public Identity
           <div class="content mt-2">
             <p>For awhile, I've been interested in establishing a secure, verifiable, public
 identity.</p>
-<p>There are <a rel="noopener nofollow noreferrer" target="_blank" href="https://keybase.io/blog/2014-10-08/the-horror-of-a-secure-golden-key">any</a> <a rel="noopener nofollow noreferrer" target="_blank" href="http://www.zdnet.com/article/microsoft-secure-boot-key-debacle-causes-security-panic/">number</a> of reasons to do this, for example,
-<a rel="noopener nofollow noreferrer" target="_blank" href="https://www.youtube.com/watch?v=pDmj_xe7EIQ">authenticity</a> and <a rel="noopener nofollow noreferrer" target="_blank" href="http://security.stackexchange.com/questions/6730/what-is-the-difference-between-authenticity-and-non-repudiation">non-repudiation</a>,
-<a rel="noopener nofollow noreferrer" target="_blank" href="https://keybase.io/docs/kbfs">frictionless sharing of files</a>, and so forth. But that's the topic of
+<p>There are <a rel="noopener nofollow noreferrer external" target="_blank" href="https://keybase.io/blog/2014-10-08/the-horror-of-a-secure-golden-key">any</a> <a rel="noopener nofollow noreferrer external" target="_blank" href="http://www.zdnet.com/article/microsoft-secure-boot-key-debacle-causes-security-panic/">number</a> of reasons to do this, for example,
+<a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.youtube.com/watch?v=pDmj_xe7EIQ">authenticity</a> and <a rel="noopener nofollow noreferrer external" target="_blank" href="https://security.stackexchange.com/questions/6730/what-is-the-difference-between-authenticity-and-non-repudiation">non-repudiation</a>,
+<a rel="noopener nofollow noreferrer external" target="_blank" href="https://keybase.io/docs/kbfs">frictionless sharing of files</a>, and so forth. But that's the topic of
 another article. What I want to talk about here is how I got to the promised
 land.</p>
-<p>First up is <a rel="noopener nofollow noreferrer" target="_blank" href="https://keybase.io">Keybase</a>, which is a really awesome software
+<p>First up is <a rel="noopener nofollow noreferrer external" target="_blank" href="https://keybase.io">Keybase</a>, which is a really awesome software
 stack that maps your identity to your public keys. You might want to
-<a rel="noopener nofollow noreferrer" target="_blank" href="https://keybase.io/docs/kbfs">read about</a> it. Go ahead, I'll wait.</p>
-<p>Signup is currently by invite only, but if you know <a rel="noopener nofollow noreferrer" target="_blank" href="https://keybase.io/adamgetchell">someone</a> already on it
+<a rel="noopener nofollow noreferrer external" target="_blank" href="https://keybase.io/docs/kbfs">read about</a> it. Go ahead, I'll wait.</p>
+<p>Signup is currently by invite only, but if you know <a rel="noopener nofollow noreferrer external" target="_blank" href="https://keybase.io/adamgetchell">someone</a> already on it
 you might be able to wrangle an invite.</p>
 <p>When you do sign up, they'll ask for an email address. Of course, we all
-know that email is <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.viget.com/articles/email-is-completely-insecure-by-default">notoriously insecure</a>, <a rel="noopener nofollow noreferrer" target="_blank" href="http://www.howtogeek.com/180604/htg-explains-why-is-spam-still-a-problem/">subject to spamming</a>,
-<a rel="noopener nofollow noreferrer" target="_blank" href="http://www.wired.com/2015/03/ugly-mail/">ad-analytics</a>, and any number of security maladies, but I didn't want to
+know that email is <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.viget.com/articles/email-is-completely-insecure-by-default">notoriously insecure</a>, <a rel="noopener nofollow noreferrer external" target="_blank" href="http://www.howtogeek.com/180604/htg-explains-why-is-spam-still-a-problem/">subject to spamming</a>,
+<a rel="noopener nofollow noreferrer external" target="_blank" href="http://www.wired.com/2015/03/ugly-mail/">ad-analytics</a>, and any number of security maladies, but I didn't want to
 bow to that (seeming) inevitability.</p>
 <p>As it turns out, this was the perfect opportunity to use another highly secure
-service I'd been playing with: <a rel="noopener nofollow noreferrer" target="_blank" href="https://proton.me">ProtonMail</a>.</p>
+service I'd been playing with: <a rel="noopener nofollow noreferrer external" target="_blank" href="https://proton.me">ProtonMail</a>.</p>
 <p>ProtonMail has encrypted identities in order to retrieve your data, is housed
 in Switzerland (so certain entities won't obtain access easily), is encrypted
 again with your own key which ProtonMail doesn't know so that they cannot
 access your data even if certain entities force them to hand it over, has mobile app versions, and implements all the right sorts of technologies to
 patch up the leaky sieve of general purpose electronic correspondence while
 still remaining useful to non-Sendmail-grognards.</p>
-<p>Now, if I'm going to bother to have a vanity domain like <a rel="noopener nofollow noreferrer" target="_blank" href="https://adamgetchell.org">adamgetchell.org</a>,
+<p>Now, if I'm going to bother to have a vanity domain like <a rel="noopener nofollow noreferrer external" target="_blank" href="https://adamgetchell.org">adamgetchell.org</a>,
 I may as well have an email address like adam@... So while the free version of
-<a rel="noopener nofollow noreferrer" target="_blank" href="https://proton.me">ProtonMail</a> is fine for tinkering, I stepped up to a paid account in order
+<a rel="noopener nofollow noreferrer external" target="_blank" href="https://proton.me">ProtonMail</a> is fine for tinkering, I stepped up to a paid account in order
 to get these and other features, as we'll go over shortly. For $48 per year,
 not too bad, and I felt good about supporting them.</p>
 <p>The next step towards greater email security is to verify you own your domain.</p>
-<p>My domain registrar is <a rel="noopener nofollow noreferrer" target="_blank" href="https://joker.com">Joker</a>, a fine German domain registrar also housed
+<p>My domain registrar is <a rel="noopener nofollow noreferrer external" target="_blank" href="https://joker.com">Joker</a>, a fine German domain registrar also housed
 in Switzerland (seeing a theme?) that runs me about $12/year. ProtonMail
 provides a nice wizard to step you through everything, so from that:</p>
 <p><img src="/img/dns-verification.png" alt="DNS Verification" /></p>
 <p>You go to your DNS registrar and add the requested TXT record.
-<a rel="noopener nofollow noreferrer" target="_blank" href="https://web.archive.org/web/20190128075300/https://docs.menandmice.com/display/MM/How+to+test+DNSSEC+validation">Validate it</a>.</p>
+<a rel="noopener nofollow noreferrer external" target="_blank" href="https://web.archive.org/web/20190128075300/https://docs.menandmice.com/display/MM/How+to+test+DNSSEC+validation">Validate it</a>.</p>
 <p>Next, you'll need to add the MX record for your vanity domain, with the data
 that ProtonMail supplies. There's a pretty screenshot I could show, but data is
 rather trivial: set up an MX record, with a value of <code>mail.protonmail.ch</code> and a
@@ -322,9 +280,9 @@ or two.</p>
 <p><img src="/img/protonmail-vanity.png" alt="Setup address using your domain in ProtonMail" /></p>
 <p>Alright, vanity email address, $\checkmark$. Now it's time to secure it.</p>
 <p>You don't want someone to be able to fake your brand new domain. This is where
-<a rel="noopener nofollow noreferrer" target="_blank" href="https://grokipedia.com/page/Domain_Name_System_Security_Extensions">DNSSEC</a> comes in. However, in my case, <a rel="noopener nofollow noreferrer" target="_blank" href="https://joker.com">Joker</a>'s DNS servers don't
+<a rel="noopener nofollow noreferrer external" target="_blank" href="https://grokipedia.com/page/Domain_Name_System_Security_Extensions">DNSSEC</a> comes in. However, in my case, <a rel="noopener nofollow noreferrer external" target="_blank" href="https://joker.com">Joker</a>'s DNS servers don't
 support it. No problem -- switch to someone who does!</p>
-<p>That someone is <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.cloudflare.com">CloudFlare</a>.</p>
+<p>That someone is <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.cloudflare.com">CloudFlare</a>.</p>
 <p>CloudFlare is a cool service that boosts your website speed via optimizations
 and CDNs, helps protect your website against some forms of malicious attacks,
 and can even mitigate DDoS.</p>
@@ -343,50 +301,50 @@ fine.)</p>
 matter to switch on DNSSEC:</p>
 <p><img src="/img/cloudflare-dnssec.png" alt="CloudFlare DNSSEC" /></p>
 <p>Now, back to email! Just like we don't want someone to spoof our domain, we
-don't want to someone to spoof emails. Time for <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.rfc-editor.org/rfc/rfc6376">DKIM</a>, <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.rfc-editor.org/rfc/rfc7208">SPF</a>, and
-<a rel="noopener nofollow noreferrer" target="_blank" href="https://en.wikipedia.org/wiki/DMARC">DMARC</a>.</p>
+don't want to someone to spoof emails. Time for <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.rfc-editor.org/rfc/rfc6376">DKIM</a>, <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.rfc-editor.org/rfc/rfc7208">SPF</a>, and
+<a rel="noopener nofollow noreferrer external" target="_blank" href="https://en.wikipedia.org/wiki/DMARC">DMARC</a>.</p>
 <p>ProtonMail provides guides for setting up anti-spoofing for custom domains,
 including configuring DKIM, SPF, and DMARC records.</p>
 <p>Whew! That was a long detour, but we finally have a secure email address to use
-for <a rel="noopener nofollow noreferrer" target="_blank" href="https://keybase.io/docs/kbfs">Keybase</a>.</p>
+for <a rel="noopener nofollow noreferrer external" target="_blank" href="https://keybase.io/docs/kbfs">Keybase</a>.</p>
 <p><img src="/img/spamminess.png" alt="Email Spamminess" /></p>
 <p>Once you've installed Keybase (e.g. <code>brew cask install keybase</code>), you'll want to
 note down your 'paper' key someplace safe (like, say, a Secure Note in
-<a rel="noopener nofollow noreferrer" target="_blank" href="https://1password.com">1Password</a>). And then, you'll want to start adding identities, such as
+<a rel="noopener nofollow noreferrer external" target="_blank" href="https://1password.com">1Password</a>). And then, you'll want to start adding identities, such as
 Twitter, GitHub, Reddit, and your website.</p>
 <p>This is pretty straightforward; you sign objects with your public key and
 post them someplace public on that service (e.g. a tweet, gist, post, or static
 file).</p>
-<p>For example, here's my <a rel="noopener nofollow noreferrer" target="_blank" href="https://gist.github.com/acgetchell/7b68d1168a45859624d0cb3369931ace">GitHub proof</a>:</p>
+<p>For example, here's my <a rel="noopener nofollow noreferrer external" target="_blank" href="https://gist.github.com/acgetchell/7b68d1168a45859624d0cb3369931ace">GitHub proof</a>:</p>
 <p>The neat thing about Keybase is that you don't need a central server to verify
 someone's identity: you can do it yourself right from the command line:</p>
 <p><img src="/img/keybase-id-proof.png" alt="Keybase proof from CLI" /></p>
 <p>Now, if you want your website to be part of your identity, you'll want it to be
-secure. My website happens to be generated by <a rel="noopener nofollow noreferrer" target="_blank" href="http://blog.getpelican.com">Pelican</a> and hosted on
+secure. My website happens to be generated by <a rel="noopener nofollow noreferrer external" target="_blank" href="http://blog.getpelican.com">Pelican</a> and hosted on
 GitHub, for which I have 2-factor authentication turned on. But by default,
-<a rel="noopener nofollow noreferrer" target="_blank" href="https://help.github.com/articles/securing-your-github-pages-site-with-https/">GitHub hosted sites only support SSL for <code>*.github.io</code> domains</a>.</p>
-<p><a rel="noopener nofollow noreferrer" target="_blank" href="https://www.cloudflare.com">CloudFlare</a> does, sorta. So we come to the second reason for
+<a rel="noopener nofollow noreferrer external" target="_blank" href="https://help.github.com/articles/securing-your-github-pages-site-with-https/">GitHub hosted sites only support SSL for <code>*.github.io</code> domains</a>.</p>
+<p><a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.cloudflare.com">CloudFlare</a> does, sorta. So we come to the second reason for
 using CloudFlare: enabling <code>https</code> on your static, custom domain. It's as easy
 as flicking a switch:</p>
 <p><img src="/img/github-ssl.png" alt="GitHub SSL" /></p>
 <p><strong>HOWEVER</strong> this is not complete; it only encrypts communication between
-the client browser and CloudFlare. <a rel="noopener nofollow noreferrer" target="_blank" href="https://help.github.com/articles/securing-your-github-pages-site-with-https/">The connection between CloudFlare and
-GitHub is unencrypted for custom domains</a>. It is also easy to do <a rel="noopener nofollow noreferrer" target="_blank" href="https://thehackerblog.com/keeping-positive-obtaining-arbitrary-wildcard-ssl-certificates-from-comodo-via-dangling-markup-injection/index.html">the
+the client browser and CloudFlare. <a rel="noopener nofollow noreferrer external" target="_blank" href="https://help.github.com/articles/securing-your-github-pages-site-with-https/">The connection between CloudFlare and
+GitHub is unencrypted for custom domains</a>. It is also easy to do <a rel="noopener nofollow noreferrer external" target="_blank" href="https://thehackerblog.com/keeping-positive-obtaining-arbitrary-wildcard-ssl-certificates-from-comodo-via-dangling-markup-injection/index.html">the
 wrong way</a>.</p>
 <p>If you didn't have a custom domain, then this doesn't apply. But where's the
 fun in that?</p>
 <p>Finally, to prevent the client from downgrading from <code>https</code> to <code>http</code>, you can
-turn on HTTP Strict Transport Security <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.owasp.org/index.php/HTTP_Strict_Transport_Security_Cheat_Sheet">(HSTS)</a>.</p>
+turn on HTTP Strict Transport Security <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.owasp.org/index.php/HTTP_Strict_Transport_Security_Cheat_Sheet">(HSTS)</a>.</p>
 <p><img src="/img/hsts.png" alt="HTTP Strict Transport Security on CloudFlare" /></p>
 <p>This comes with some sizeable caveats, so definitely read them.</p>
-<p>At last, you can check your work here: <a rel="noopener nofollow noreferrer" target="_blank" href="https://en.internet.nl">https://en.internet.nl</a>.</p>
-<p>And now, finally, you have a <a rel="noopener nofollow noreferrer" target="_blank" href="https://keybase.io/docs/kbfs">nice, secure, publicly verifiable identity</a>:</p>
+<p>At last, you can check your work here: <a rel="noopener nofollow noreferrer external" target="_blank" href="https://en.internet.nl">https://en.internet.nl</a>.</p>
+<p>And now, finally, you have a <a rel="noopener nofollow noreferrer external" target="_blank" href="https://keybase.io/docs/kbfs">nice, secure, publicly verifiable identity</a>:</p>
 <p><img src="/img/keybase.png" alt="Adam&#39;s Keybase info" /></p>
 <h2 id="update">Update</h2>
 <p>Here are two videos from CloudFlare on boosting site speed and security:</p>
 <ul>
-<li><a rel="noopener nofollow noreferrer" target="_blank" href="https://web.archive.org/web/20171107000548/https://vimeo.com/157530322">Increase the speed of your site - CloudFlare Performance Tips</a></li>
-<li><a rel="noopener nofollow noreferrer" target="_blank" href="https://web.archive.org/web/20171107000550/https://vimeo.com/162142298">User Privacy &amp; Data Integrity</a></li>
+<li><a rel="noopener nofollow noreferrer external" target="_blank" href="https://web.archive.org/web/20171107000548/https://vimeo.com/157530322">Increase the speed of your site - CloudFlare Performance Tips</a></li>
+<li><a rel="noopener nofollow noreferrer external" target="_blank" href="https://web.archive.org/web/20171107000550/https://vimeo.com/162142298">User Privacy &amp; Data Integrity</a></li>
 </ul>
 
           </div>
@@ -399,6 +357,8 @@ turn on HTTP Strict Transport Security <a rel="noopener nofollow noreferrer" tar
 
 
   
+
+  
   <section class="modal" id="search-modal">
     <div class="modal-background"></div>
     <div class="modal-card">
@@ -406,14 +366,16 @@ turn on HTTP Strict Transport Security <a rel="noopener nofollow noreferrer" tar
         <p class="modal-card-title">Search</p>
       </header>
       <section class="modal-card-body">
-        <div class="field mb-2">
-          <div class="control">
-            <input class="input" id="search" placeholder="Search this website." type="search" />
-          </div>
-        </div>
-        <div class="search-results">
-          <div class="search-results__items"></div>
-        </div>
+        
+  <div class="field mb-2">
+    <div class="control">
+      <input class="input" id="search" aria-label="Search" placeholder="Search this website." type="search" />
+    </div>
+  </div>
+  <div class="search-results">
+    <div class="search-results__items" aria-live="polite"></div>
+  </div>
+  
       </section>
     </div>
     <button aria-label="close" class="modal-close is-large"></button>
@@ -439,7 +401,7 @@ turn on HTTP Strict Transport Security <a rel="noopener nofollow noreferrer" tar
           
           
 <div class="level-item has-text-centered">
-  <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;www.adamgetchell.org&#x2F;posts&#x2F;can-ligo-detect-graviton&#x2F;">
+  <a class="button is-black is-outlined" href="https://www.adamgetchell.org/posts/can-ligo-detect-graviton/">
     
     <span class="icon mr-2">
       <i class="fas fa-arrow-circle-left"></i>
@@ -455,7 +417,7 @@ turn on HTTP Strict Transport Security <a rel="noopener nofollow noreferrer" tar
           
           
 <div class="level-item has-text-centered">
-  <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;www.adamgetchell.org&#x2F;posts&#x2F;designing-a-metropolis-class&#x2F;">
+  <a class="button is-black is-outlined" href="https://www.adamgetchell.org/posts/designing-a-metropolis-class/">
     
     Designing a Metropolis Class
     

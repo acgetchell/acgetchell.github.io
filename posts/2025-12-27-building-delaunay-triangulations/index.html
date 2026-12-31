@@ -1,31 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1" name="viewport" />
   <meta content="#ffffff" name="theme-color" />
   <meta content="#da532c" name="msapplication-TileColor" />
-
   
-  
-  
-  
+  <link rel="alternate" type="application/rss+xml" title="Adam&#39;s Entropy" href="https://www.adamgetchell.org/rss.xml" />
+  <link rel="alternate" type="application/atom+xml" title="Adam&#39;s Entropy" href="https://www.adamgetchell.org/atom.xml" />
   
 
   
+  
+  
+  
+  
 
   
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.1/css/academicons.min.css" integrity="sha384-FIue+PI4SsI9XfHCz8dBLg33b0c1fMJgNU3X//L26FYbGnlSEfWmNT7zgWc2N9b6" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css" integrity="sha256-AbA177XfpSnFEvgpYu1jMygiLabzPCJCRIBtR5jGc0k=" crossorigin="anonymous">
+  
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.6/css/academicons.min.css" integrity="sha384-IAnhEDrYZnLsYcVzowpizdxXTHFovW5/CkZObGfY2QuaCKaQpvLCjj45LGb4Q/yE" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css" integrity="sha384-qrALq7+6jBOZIQsNnT6xGkMDru64qD6uTlDra39xrt2SoXl4pO3FX6Roz/RpR/BS" crossorigin="anonymous">
   <link href="https://www.adamgetchell.org/deep-thought.css" rel="stylesheet" />
   
   
 
   <title>
     
-Adam&#x27;s Entropy | Building Delaunay Triangulations
+Adam&#39;s Entropy | Building Delaunay Triangulations
 
   </title>
 
@@ -34,12 +38,17 @@ Adam&#x27;s Entropy | Building Delaunay Triangulations
   
 
   
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/katex.min.css" integrity="sha384-BEr4uE5jhhMZajMxrUuiDsUH3oYU4Sa5CAHJFgwRcgDPPGPQYWen85GahgSWzGOr" crossorigin="anonymous">
+  <style>
+    /* Keep wide equations scrollable inside the article, including their left edge. */
+    .katex-display { overflow-x: auto; padding-block: 0.5em; }
+    .katex-display > .katex { min-width: max-content; }
+  </style>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/katex.min.js" integrity="sha384-XiaKOUE+Icv8TQR/khDY2VqGlKBvSNShT4Fj7d5e+K0XvRjP1jhIpNN18oG+Vvd/" crossorigin="anonymous"></script>
 
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/mathtex-script-type.min.js" integrity="sha384-jiBVvJ8NGGj5n7kJaiWwWp9AjC+Yh8rhZY3GtAX8yU28azcLgoRo4oukO87g7zDT" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/contrib/mathtex-script-type.min.js" integrity="sha384-W8gaN87yMtPe/iAcxlyIDA8OVOzZvVD4c/HEE6QHhIyo8yHnVSXLzzy+eNWwpivm" crossorigin="anonymous"></script>
   
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.6/dist/contrib/auto-render.min.js" integrity="sha384-EuueiR9dKnqzLXvC6pAUEt3tJ1tkTlO97f7N3Ce89pwD4ImNXZ4caczsLvoGyxPi" crossorigin="anonymous"></script>
   
   
 </head>
@@ -48,12 +57,13 @@ Adam&#x27;s Entropy | Building Delaunay Triangulations
   <nav aria-label="section navigation" class="navbar is-light" role="navigation">
     <div class="container">
       <div class="navbar-brand">
-        <a class="navbar-item is-size-5 has-text-weight-bold" href="https:&#x2F;&#x2F;www.adamgetchell.org">Adam&#x27;s Entropy</a>
-        <a aria-expanded="false" aria-label="menu" class="navbar-burger burger" data-target="navMenu" role="button">
+        <a class="navbar-item is-size-5 has-text-weight-bold" href="https://www.adamgetchell.org">Adam&#39;s Entropy</a>
+        <button type="button" aria-expanded="false" aria-label="menu" class="navbar-burger" aria-controls="navMenu">
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
           <span aria-hidden="true"></span>
-        </a>
+          <span aria-hidden="true"></span>
+        </button>
       </div>
       <div class="navbar-menu" id="navMenu">
         <div class="navbar-end has-text-centered">
@@ -62,89 +72,43 @@ Adam&#x27;s Entropy | Building Delaunay Triangulations
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;about">
+          <a class="navbar-item has-text-weight-semibold" href="/about">
             About
           </a>
           
           
           
-          
-            
-            
-            
-              
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;">
+          <a class="navbar-item has-text-weight-semibold" href="/">
             Home
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;papers">
+          <a class="navbar-item has-text-weight-semibold" href="/papers">
             Papers
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-              
-            
-          
-          <a class="navbar-item has-text-weight-semibold is-active" href="&#x2F;posts">
+          <a class="navbar-item has-text-weight-semibold is-active" href="/posts">
             Posts
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;projects">
+          <a class="navbar-item has-text-weight-semibold" href="/projects">
             Projects
           </a>
           
           
           
-          
-            
-            
-            
-            
-            
-          
-          <a class="navbar-item has-text-weight-semibold" href="&#x2F;tags">
+          <a class="navbar-item has-text-weight-semibold" href="/tags">
             Tags
           </a>
           
           
           
-          <a class="navbar-item" id="nav-search" title="Search" data-target="#search-modal">
+          <a class="navbar-item" id="nav-search" title="Search" href="https://www.adamgetchell.org/search/">
             <span class="icon">
               <i class="fas fa-search"></i>
             </span>
@@ -186,6 +150,7 @@ Adam&#x27;s Entropy | Building Delaunay Triangulations
   <span><time datetime="2025-12-27T15:10:20-08:00">December 27, 2025</time></span>
 </span>
 
+              
             </div>
             <div class="column is-4 has-text-right-desktop">
               
@@ -197,7 +162,7 @@ Adam&#x27;s Entropy | Building Delaunay Triangulations
   <span class="icon">
     <i class="fas fa-pencil-alt"></i>
   </span>
-  <span>951 words</span>
+  <span>957 words</span>
 </span>
 
             </div>
@@ -209,45 +174,35 @@ Adam&#x27;s Entropy | Building Delaunay Triangulations
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/cdt/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>cdt</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/cgal/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>cgal</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/delaunay/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>delaunay</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/geometry/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>geometry</span>
     </span>
   </a>
   
   <a class="has-text-info-dark has-text-weight-semibold" href="https://www.adamgetchell.org/tags/triangulation/">
     <span class="icon-text">
-      <span class="icon">
-        <i class="fas fa-tag"></i>
-      </span>
+      <span class="icon"><i class="fas fa-tag"></i></span>
       <span>triangulation</span>
     </span>
   </a>
@@ -258,33 +213,33 @@ Adam&#x27;s Entropy | Building Delaunay Triangulations
             </div>
           </div>
           <div class="content mt-2">
-            <p><a href="https://www.adamgetchell.org/posts/designing-a-metropolis-class/">Awhile ago</a>, I started discussing the internals of a Metropolis class for <a rel="noopener nofollow noreferrer" target="_blank" href="https://grokipedia.com/page/Markov_chain_Monte_Carlo">MCMC</a> sampling of ensembles
+            <p><a href="https://www.adamgetchell.org/posts/designing-a-metropolis-class/">Awhile ago</a>, I started discussing the internals of a Metropolis class for <a rel="noopener nofollow noreferrer external" target="_blank" href="https://grokipedia.com/page/Markov_chain_Monte_Carlo">MCMC</a> sampling of ensembles
 produced by causal dynamical triangulations, a promising approach to quantum gravity that allows the use of computers. Well, since then I've experienced
 a number of things:</p>
 <ul>
-<li><a rel="noopener nofollow noreferrer" target="_blank" href="https://www.cgal.org/">CGAL</a> is an amazing library with decades of scholarship behind it. However, to make use of it <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/CDT-plusplus">my implementation</a> required over
-160 other C++ libraries, including heavyweight dependencies like <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.boost.org/">Boost</a> and <a rel="noopener nofollow noreferrer" target="_blank" href="https://eigen.tuxfamily.org/dox/">Eigen</a>. I spent more time managing these dependencies than I
+<li><a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.cgal.org/">CGAL</a> is an amazing library with decades of scholarship behind it. However, to make use of it <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/CDT-plusplus">my implementation</a> required over
+160 other C++ libraries, including heavyweight dependencies like <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.boost.org/">Boost</a> and <a rel="noopener nofollow noreferrer external" target="_blank" href="https://eigen.tuxfamily.org/dox/">Eigen</a>. I spent more time managing these dependencies than I
 did writing useful code to take advantage of CGAL's capabilities.</li>
-<li>I also found that implementing the <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.sciencedirect.com/science/article/pii/S0195669813800807">Pachner</a> moves necessary for <a rel="noopener nofollow noreferrer" target="_blank" href="https://arxiv.org/abs/hep-th/0105267">CDT</a> was more difficult than I expected, and I alternated between making progress and getting stuck on various issues ranging from various library bugs, to <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/bistellar-flip/">impedance mismatches</a>, down to compiler-level issues.</li>
-<li>Finally, I discovered that my particular use case for <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.cgal.org/">CGAL</a> involved millions of repeated re-triangulations that resulted in various memory leaks, segfaults, and other impossible-for-me-to-debug issues. (Ironically, just keeping my project up-to-date I filed many, <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/search?q=author%3Aacgetchell+is%3Aissue+cgal&amp;type=issues">many bug reports</a> exposing issues not seen in usual test cases.)</li>
+<li>I also found that implementing the <a rel="noopener nofollow noreferrer external" target="_blank" href="https://doi.org/10.1016/S0195-6698(13)80080-7">Pachner</a> moves necessary for <a rel="noopener nofollow noreferrer external" target="_blank" href="https://arxiv.org/abs/hep-th/0105267">CDT</a> was more difficult than I expected, and I alternated between making progress and getting stuck on various issues ranging from various library bugs, to <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/bistellar-flip/">impedance mismatches</a>, down to compiler-level issues.</li>
+<li>Finally, I discovered that my particular use case for <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.cgal.org/">CGAL</a> involved millions of repeated re-triangulations that resulted in various memory leaks, segfaults, and other impossible-for-me-to-debug issues. (Ironically, just keeping my project up-to-date I filed many, <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/search?q=author%3Aacgetchell+is%3Aissue+cgal&amp;type=issues">many bug reports</a> exposing issues not seen in usual test cases.)</li>
 </ul>
 <p>All of this finally tipped the balance from "use these battle-tested libraries" to "roll my own implementation".</p>
 <p>After this experience, I decided that I wanted:</p>
 <ul>
 <li>A performant, memory and thread-safe language that allows me to do low-level things while managing complexity</li>
 <li>Ideally with a functional programming paradigm to make reasoning about code easier</li>
-<li>And a developer-friendly toolchain that makes things like <a rel="noopener nofollow noreferrer" target="_blank" href="https://doc.rust-lang.org/cargo/">dependency management</a>, <a rel="noopener nofollow noreferrer" target="_blank" href="https://doc.rust-lang.org/stable/clippy/index.html">linting</a>, <a rel="noopener nofollow noreferrer" target="_blank" href="https://doc.rust-lang.org/book/ch11-01-writing-tests.html">testing</a>, and <a rel="noopener nofollow noreferrer" target="_blank" href="https://doc.rust-lang.org/cargo/commands/cargo-doc.html">documenting</a> easy instead of a constant struggle</li>
-<li>With a reasonable <a rel="noopener nofollow noreferrer" target="_blank" href="https://crates.io/search?q=scientific%20computing">ecosystem</a> of libraries for numerical computing, linear algebra, and data visualization</li>
+<li>And a developer-friendly toolchain that makes things like <a rel="noopener nofollow noreferrer external" target="_blank" href="https://doc.rust-lang.org/cargo/">dependency management</a>, <a rel="noopener nofollow noreferrer external" target="_blank" href="https://doc.rust-lang.org/stable/clippy/index.html">linting</a>, <a rel="noopener nofollow noreferrer external" target="_blank" href="https://doc.rust-lang.org/book/ch11-01-writing-tests.html">testing</a>, and <a rel="noopener nofollow noreferrer external" target="_blank" href="https://doc.rust-lang.org/cargo/commands/cargo-doc.html">documenting</a> easy instead of a constant struggle</li>
+<li>With a reasonable <a rel="noopener nofollow noreferrer external" target="_blank" href="https://crates.io/search?q=scientific%20computing">ecosystem</a> of libraries for numerical computing, linear algebra, and data visualization</li>
 </ul>
-<p>I chose <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.rust-lang.org/">Rust</a> 🦀.</p>
-<p>(I considered <a rel="noopener nofollow noreferrer" target="_blank" href="https://julialang.org/">Julia</a>, but ruled out garbage-collected languages, which also eliminates <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.python.org/">Python</a>, despite it's popularity in scientific computing.
+<p>I chose <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.rust-lang.org/">Rust</a> 🦀.</p>
+<p>(I considered <a rel="noopener nofollow noreferrer external" target="_blank" href="https://julialang.org/">Julia</a>, but ruled out garbage-collected languages, which also eliminates <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.python.org/">Python</a>, despite it's popularity in scientific computing.
 To be fair, I do use Python for tooling and data analysis, just not for performance-critical code.)</p>
-<p><a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/CDT-plusplus">This project</a> has already progressed through numerous iterations and languages.
-The <a rel="noopener nofollow noreferrer" target="_blank" href="https://arxiv.org/pdf/1110.6875">first implementation</a> I started working with was in <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.sbcl.org">Lisp</a>; from there I attempted to port it to <a rel="noopener nofollow noreferrer" target="_blank" href="https://clojure.org/">Clojure</a> and then <a rel="noopener nofollow noreferrer" target="_blank" href="https://fsharp.org/">F#</a> before finding <a rel="noopener nofollow noreferrer" target="_blank" href="https://www.cgal.org/">CGAL</a> and setting on a full re-write in <a rel="noopener nofollow noreferrer" target="_blank" href="https://isocpp.org/">C++</a>. That, in turn, led to many years of struggle.</p>
+<p><a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/CDT-plusplus">This project</a> has already progressed through numerous iterations and languages.
+The <a rel="noopener nofollow noreferrer external" target="_blank" href="https://arxiv.org/pdf/1110.6875">first implementation</a> I started working with was in <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.sbcl.org">Lisp</a>; from there I attempted to port it to <a rel="noopener nofollow noreferrer external" target="_blank" href="https://clojure.org/">Clojure</a> and then <a rel="noopener nofollow noreferrer external" target="_blank" href="https://fsharp.org/">F#</a> before finding <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.cgal.org/">CGAL</a> and setting on a full re-write in <a rel="noopener nofollow noreferrer external" target="_blank" href="https://www.open-std.org/jtc1/sc22/wg21/">C++</a>. That, in turn, led to many years of struggle.</p>
 <p>So, I started afresh with the building blocks<sup class="footnote-reference"><a href="#1">1</a></sup>: implement a Delaunay triangulation library for Rust, using CGAL as a
-reference implementation, with only the functionality I needed for <a rel="noopener nofollow noreferrer" target="_blank" href="https://arxiv.org/abs/hep-th/0105267">CDT</a>. Originally this library was called <code>d-delaunay</code>, but then I found the
+reference implementation, with only the functionality I needed for <a rel="noopener nofollow noreferrer external" target="_blank" href="https://arxiv.org/abs/hep-th/0105267">CDT</a>. Originally this library was called <code>d-delaunay</code>, but then I found the
 maintainer of the <code>delaunay</code> crate and after a brief discussion he agreed to transfer ownership to me. So now I've expanded the goals of the new crate to
-also be useful for the original users. Along the way I completed a <a rel="noopener nofollow noreferrer" target="_blank" href="https://letsgetrusty.com">Rust bootcamp</a>.</p>
+also be useful for the original users. Along the way I completed a <a rel="noopener nofollow noreferrer external" target="_blank" href="https://letsgetrusty.com">Rust bootcamp</a>.</p>
 <p>Then AI came along and turbocharged my development efficiency. (In fact, there were so many game-changing moments that I was convinced to pursue further research and studies, but that's the topic for another post. 🙂)</p>
 <p>I have been able to rapidly iterate on the implementation. I have a much better understanding and appreciation for the algorithms in general and CGAL's
 design decisions in particular. And I have mostly followed CGAL's design, with a few guiding principles:</p>
@@ -292,17 +247,17 @@ design decisions in particular. And I have mostly followed CGAL's design, with a
 <li>Don't Repeat Yourself (DRY) - I ❤️ 🦀 macros!</li>
 <li>You Ain't Gonna Need It (YAGNI) - Only implement what is necessary, when it is necessary.</li>
 <li>Idiomatic Rust - I hope that using this crate will feel natural to Rustaceans.</li>
-<li>Performance &amp; Memory Safety - This needs to be both fast and accurate. My <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/causal-dynamical-triangulations">CDT use case</a> will re-triangulate millions of times per simulation. I ❤️ 🦀 error handling!</li>
+<li>Performance &amp; Memory Safety - This needs to be both fast and accurate. My <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/causal-dynamical-triangulations">CDT use case</a> will re-triangulate millions of times per simulation. I ❤️ 🦀 error handling!</li>
 <li>Reproducibility &amp; Accuracy - Floating point errors are the bane of computational geometry. The library needs to be tested against and handle a wide
-range of edge cases. I ❤️ <a rel="noopener nofollow noreferrer" target="_blank" href="https://crates.io/crates/proptest">Property-Based Testing</a>! (And <a rel="noopener nofollow noreferrer" target="_blank" href="https://model-checking.github.io/kani/">Kani</a> is a stretch goal for formal verification of critical algorithms.)</li>
+range of edge cases. I ❤️ <a rel="noopener nofollow noreferrer external" target="_blank" href="https://crates.io/crates/proptest">Property-Based Testing</a>! (And <a rel="noopener nofollow noreferrer external" target="_blank" href="https://model-checking.github.io/kani/">Kani</a> is a stretch goal for formal verification of critical algorithms.)</li>
 </ul>
-<p>So, after a few years of intermittent work, I present to you <a rel="noopener nofollow noreferrer" target="_blank" href="https://crates.io/crates/delaunay">delaunay</a> 📦!</p>
-<p>It's still a work in progress, but I am excited about the how far I've come. You can see what's been done in the <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/delaunay/blob/main/CHANGELOG.md">CHANGELOG.md</a> <sup class="footnote-reference"><a href="#2">2</a></sup>, as well as what I'm
-still planning to do in the <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/delaunay/issues">issues</a> and <a rel="noopener nofollow noreferrer" target="_blank" href="https://github.com/acgetchell/delaunay/tree/main/docs">documentation</a>.</p>
+<p>So, after a few years of intermittent work, I present to you <a rel="noopener nofollow noreferrer external" target="_blank" href="https://crates.io/crates/delaunay">delaunay</a> 📦!</p>
+<p>It's still a work in progress, but I am excited about the how far I've come. You can see what's been done in the <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/delaunay/blob/main/CHANGELOG.md">CHANGELOG.md</a> <sup class="footnote-reference"><a href="#2">2</a></sup>, as well as what I'm
+still planning to do in the <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/delaunay/issues">issues</a> and <a rel="noopener nofollow noreferrer external" target="_blank" href="https://github.com/acgetchell/delaunay/tree/main/docs">documentation</a>.</p>
 <p>I look forward to sharing more about it in future posts!</p>
 <div class="footnote-definition" id="1"><sup class="footnote-definition-label">1</sup>
-<p>Said building blocks expanded to include fast linear algebra, which I started off by using <a rel="noopener nofollow noreferrer" target="_blank" href="https://crates.io/crates/nalgebra">nalgebra</a>, but then after testing wrote my own minimal
-<a rel="noopener nofollow noreferrer" target="_blank" href="https://crates.io/crates/la-stack">stack-based linear algebra library</a> optimized for small dimensions.</p>
+<p>Said building blocks expanded to include fast linear algebra, which I started off by using <a rel="noopener nofollow noreferrer external" target="_blank" href="https://crates.io/crates/nalgebra">nalgebra</a>, but then after testing wrote my own minimal
+<a rel="noopener nofollow noreferrer external" target="_blank" href="https://crates.io/crates/la-stack">stack-based linear algebra library</a> optimized for small dimensions.</p>
 </div>
 <div class="footnote-definition" id="2"><sup class="footnote-definition-label">2</sup>
 <p>Generating these automatically from commits led to another Python side quest, which I hope to publish on PyPI.</p>
@@ -318,6 +273,8 @@ still planning to do in the <a rel="noopener nofollow noreferrer" target="_blank
 
 
   
+
+  
   <section class="modal" id="search-modal">
     <div class="modal-background"></div>
     <div class="modal-card">
@@ -325,14 +282,16 @@ still planning to do in the <a rel="noopener nofollow noreferrer" target="_blank
         <p class="modal-card-title">Search</p>
       </header>
       <section class="modal-card-body">
-        <div class="field mb-2">
-          <div class="control">
-            <input class="input" id="search" placeholder="Search this website." type="search" />
-          </div>
-        </div>
-        <div class="search-results">
-          <div class="search-results__items"></div>
-        </div>
+        
+  <div class="field mb-2">
+    <div class="control">
+      <input class="input" id="search" aria-label="Search" placeholder="Search this website." type="search" />
+    </div>
+  </div>
+  <div class="search-results">
+    <div class="search-results__items" aria-live="polite"></div>
+  </div>
+  
       </section>
     </div>
     <button aria-label="close" class="modal-close is-large"></button>
@@ -358,7 +317,7 @@ still planning to do in the <a rel="noopener nofollow noreferrer" target="_blank
           
           
 <div class="level-item has-text-centered">
-  <a class="button is-black is-outlined" href="https:&#x2F;&#x2F;www.adamgetchell.org&#x2F;posts&#x2F;a-tale-of-two-test-frameworks&#x2F;">
+  <a class="button is-black is-outlined" href="https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/">
     
     <span class="icon mr-2">
       <i class="fas fa-arrow-circle-left"></i>
