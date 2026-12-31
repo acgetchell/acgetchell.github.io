@@ -13,7 +13,7 @@
         <updated>2025-12-27T15:10:20-08:00</updated>
         
         <author>
-          <name>Unknown</name>
+          <name>Adam Getchell</name>
         </author>
         
         <link rel="alternate" type="text/html" href="https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/"/>
@@ -77,7 +77,7 @@ still planning to do in the &lt;a rel=&quot;noopener nofollow noreferrer externa
         <updated>2025-12-25T00:00:00-08:00</updated>
         
         <author>
-          <name>Unknown</name>
+          <name>Adam Getchell</name>
         </author>
         
         <link rel="alternate" type="text/html" href="https://www.adamgetchell.org/papers/"/>
@@ -100,7 +100,7 @@ still planning to do in the &lt;a rel=&quot;noopener nofollow noreferrer externa
         <updated>2026-12-30T00:00:00+00:00</updated>
         
         <author>
-          <name>Unknown</name>
+          <name>Adam Getchell</name>
         </author>
         
         <link rel="alternate" type="text/html" href="https://www.adamgetchell.org/projects/"/>
@@ -128,7 +128,7 @@ still planning to do in the &lt;a rel=&quot;noopener nofollow noreferrer externa
         <updated>2026-12-30T00:00:00+00:00</updated>
         
         <author>
-          <name>Unknown</name>
+          <name>Adam Getchell</name>
         </author>
         
         <link rel="alternate" type="text/html" href="https://www.adamgetchell.org/about/"/>
@@ -166,7 +166,7 @@ still planning to do in the &lt;a rel=&quot;noopener nofollow noreferrer externa
         <updated>2022-05-20T12:57:43-07:00</updated>
         
         <author>
-          <name>Unknown</name>
+          <name>Adam Getchell</name>
         </author>
         
         <link rel="alternate" type="text/html" href="https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/"/>
@@ -277,7 +277,7 @@ a package manager like &lt;a rel=&quot;noopener nofollow noreferrer external&quo
         <updated>2020-01-30T00:39:09-08:00</updated>
         
         <author>
-          <name>Unknown</name>
+          <name>Adam Getchell</name>
         </author>
         
         <link rel="alternate" type="text/html" href="https://www.adamgetchell.org/posts/designing-a-metropolis-class/"/>
@@ -481,7 +481,7 @@ path integrals.&lt;/em&gt;)&lt;/p&gt;
         <updated>2016-08-15T00:00:00+00:00</updated>
         
         <author>
-          <name>Unknown</name>
+          <name>Adam Getchell</name>
         </author>
         
         <link rel="alternate" type="text/html" href="https://www.adamgetchell.org/posts/2016-08-11-public-identity/"/>
@@ -531,7 +531,7 @@ DNS-land; eat lunch, or have some coffee, or play your favorite game for a tick
 or two.&lt;/p&gt;
 &lt;p&gt;Now you can just add the address in ProtonMail&#39;s Wizard (Settings-&amp;gt;Domains)&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;/img/protonmail-vanity.png&quot; alt=&quot;Setup address using your domain in ProtonMail&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;Alright, vanity email address, $\checkmark$. Now it&#39;s time to secure it.&lt;/p&gt;
+&lt;p&gt;Alright, vanity email address, ✓. Now it&#39;s time to secure it.&lt;/p&gt;
 &lt;p&gt;You don&#39;t want someone to be able to fake your brand new domain. This is where
 &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://grokipedia.com/page/Domain_Name_System_Security_Extensions&quot;&gt;DNSSEC&lt;/a&gt; comes in. However, in my case, &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://joker.com&quot;&gt;Joker&lt;/a&gt;&#39;s DNS servers don&#39;t
 support it. No problem -- switch to someone who does!&lt;/p&gt;
@@ -608,7 +608,7 @@ turn on HTTP Strict Transport Security &lt;a rel=&quot;noopener nofollow norefer
         <updated>2011-12-28T17:51:16-08:00</updated>
         
         <author>
-          <name>Unknown</name>
+          <name>Adam Getchell</name>
         </author>
         
         <link rel="alternate" type="text/html" href="https://www.adamgetchell.org/posts/can-ligo-detect-graviton/"/>

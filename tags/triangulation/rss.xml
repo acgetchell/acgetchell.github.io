@@ -1,20 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
-    <channel>
-      <title>Adam&#39;s Entropy - triangulation</title>
-      <link>https://www.adamgetchell.org</link>
-      <description>One particular random walk through life.</description>
-      <generator>Zola</generator>
-      <language>en</language>
-      <atom:link href="https://www.adamgetchell.org/tags/triangulation/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Sat, 27 Dec 2025 15:10:20 -0800</lastBuildDate>
-      <item>
-          <title>Building Delaunay Triangulations</title>
-          <pubDate>Sat, 27 Dec 2025 15:10:20 -0800</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/</link>
-          <guid>https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/</guid>
-          <description xml:base="https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/">&lt;p&gt;&lt;a href=&quot;https://www.adamgetchell.org/posts/designing-a-metropolis-class/&quot;&gt;Awhile ago&lt;/a&gt;, I started discussing the internals of a Metropolis class for &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://grokipedia.com/page/Markov_chain_Monte_Carlo&quot;&gt;MCMC&lt;/a&gt; sampling of ensembles
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Adam&#39;s Entropy - triangulation</title>
+    <link>https://www.adamgetchell.org/tags/triangulation/</link>
+    <description>One particular random walk through life.</description>
+    <language>en</language>
+    <generator>Zola</generator>
+    <atom:link href="https://www.adamgetchell.org/tags/triangulation/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 27 Dec 2025 15:10:20 -0800</lastBuildDate>
+    
+    <item>
+      <title>Building Delaunay Triangulations</title>
+      <pubDate>Sat, 27 Dec 2025 15:10:20 -0800</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/</link>
+      <guid>https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/</guid>
+      <description xml:base="https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/">&lt;p&gt;&lt;a href=&quot;https://www.adamgetchell.org/posts/designing-a-metropolis-class/&quot;&gt;Awhile ago&lt;/a&gt;, I started discussing the internals of a Metropolis class for &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://grokipedia.com/page/Markov_chain_Monte_Carlo&quot;&gt;MCMC&lt;/a&gt; sampling of ensembles
 produced by causal dynamical triangulations, a promising approach to quantum gravity that allows the use of computers. Well, since then I&#39;ve experienced
 a number of things:&lt;/p&gt;
 &lt;ul&gt;
@@ -64,6 +68,7 @@ still planning to do in the &lt;a rel=&quot;noopener nofollow noreferrer externa
 &lt;p&gt;Generating these automatically from commits led to another Python side quest, which I hope to publish on PyPI.&lt;/p&gt;
 &lt;/div&gt;
 </description>
-      </item>
-    </channel>
+    </item>
+    
+  </channel>
 </rss>

@@ -1,20 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
-    <channel>
-      <title>Adam&#39;s Entropy - gravitational-waves</title>
-      <link>https://www.adamgetchell.org</link>
-      <description>One particular random walk through life.</description>
-      <generator>Zola</generator>
-      <language>en</language>
-      <atom:link href="https://www.adamgetchell.org/tags/gravitational-waves/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Wed, 28 Dec 2011 17:51:16 -0800</lastBuildDate>
-      <item>
-          <title>Can LIGO Detect A Graviton?</title>
-          <pubDate>Wed, 28 Dec 2011 17:51:16 -0800</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/posts/can-ligo-detect-graviton/</link>
-          <guid>https://www.adamgetchell.org/posts/can-ligo-detect-graviton/</guid>
-          <description xml:base="https://www.adamgetchell.org/posts/can-ligo-detect-graviton/">&lt;p&gt;&lt;em&gt;A lecture given 10/27/08 by Professor Freeman Dyson of the Institute of
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Adam&#39;s Entropy - gravitational-waves</title>
+    <link>https://www.adamgetchell.org/tags/gravitational-waves/</link>
+    <description>One particular random walk through life.</description>
+    <language>en</language>
+    <generator>Zola</generator>
+    <atom:link href="https://www.adamgetchell.org/tags/gravitational-waves/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 28 Dec 2011 17:51:16 -0800</lastBuildDate>
+    
+    <item>
+      <title>Can LIGO Detect A Graviton?</title>
+      <pubDate>Wed, 28 Dec 2011 17:51:16 -0800</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/posts/can-ligo-detect-graviton/</link>
+      <guid>https://www.adamgetchell.org/posts/can-ligo-detect-graviton/</guid>
+      <description xml:base="https://www.adamgetchell.org/posts/can-ligo-detect-graviton/">&lt;p&gt;&lt;em&gt;A lecture given 10/27/08 by Professor Freeman Dyson of the Institute of
 Advanced Studies at Princeton, in honor of the 100th anniversary of the
 founding of the University of California, Davis.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;$$E=\left(\frac{c^{2}}{32\pi G}\right)\omega^{2}f^{2}$$
@@ -73,6 +77,7 @@ neutrinos.&lt;/p&gt;
 &lt;p&gt;This site is built with &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.getzola.org&quot;&gt;Zola&lt;/a&gt; (theme: DeepThought) and uses &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://katex.org&quot;&gt;KaTeX&lt;/a&gt; auto-render for &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.latex-project.org&quot;&gt;LaTeX&lt;/a&gt;-style math.&lt;/p&gt;
 &lt;/div&gt;
 </description>
-      </item>
-    </channel>
+    </item>
+    
+  </channel>
 </rss>

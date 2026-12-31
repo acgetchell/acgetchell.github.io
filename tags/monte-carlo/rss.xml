@@ -1,20 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
-    <channel>
-      <title>Adam&#39;s Entropy - monte-carlo</title>
-      <link>https://www.adamgetchell.org</link>
-      <description>One particular random walk through life.</description>
-      <generator>Zola</generator>
-      <language>en</language>
-      <atom:link href="https://www.adamgetchell.org/tags/monte-carlo/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Thu, 30 Jan 2020 00:39:09 -0800</lastBuildDate>
-      <item>
-          <title>Designing a Metropolis Class</title>
-          <pubDate>Thu, 30 Jan 2020 00:39:09 -0800</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/posts/designing-a-metropolis-class/</link>
-          <guid>https://www.adamgetchell.org/posts/designing-a-metropolis-class/</guid>
-          <description xml:base="https://www.adamgetchell.org/posts/designing-a-metropolis-class/">&lt;p&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;http://arxiv.org/abs/hep-th/0105267&quot;&gt;Causal Dynamical Triangulations&lt;/a&gt; computes the path integral of the
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Adam&#39;s Entropy - monte-carlo</title>
+    <link>https://www.adamgetchell.org/tags/monte-carlo/</link>
+    <description>One particular random walk through life.</description>
+    <language>en</language>
+    <generator>Zola</generator>
+    <atom:link href="https://www.adamgetchell.org/tags/monte-carlo/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 30 Jan 2020 00:39:09 -0800</lastBuildDate>
+    
+    <item>
+      <title>Designing a Metropolis Class</title>
+      <pubDate>Thu, 30 Jan 2020 00:39:09 -0800</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/posts/designing-a-metropolis-class/</link>
+      <guid>https://www.adamgetchell.org/posts/designing-a-metropolis-class/</guid>
+      <description xml:base="https://www.adamgetchell.org/posts/designing-a-metropolis-class/">&lt;p&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;http://arxiv.org/abs/hep-th/0105267&quot;&gt;Causal Dynamical Triangulations&lt;/a&gt; computes the path integral of the
 quantum universe numerically.&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#1&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
 &lt;p&gt;$$I_{EH}=\int\mathcal{D}[g(M)]e^{iS_{EH}} \rightarrow \sum \frac{1}{C_t}e^{-S_{R}}$$&lt;/p&gt;
 &lt;p&gt;Where $S_{EH}$ is the Einstein-Hilbert action:&lt;/p&gt;
@@ -204,6 +208,7 @@ access to the new dD Triangulation package, which I will need for (3+1)D
 path integrals.&lt;/em&gt;)&lt;/p&gt;
 &lt;/div&gt;
 </description>
-      </item>
-    </channel>
+    </item>
+    
+  </channel>
 </rss>

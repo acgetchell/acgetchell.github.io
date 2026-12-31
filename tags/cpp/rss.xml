@@ -1,20 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
-    <channel>
-      <title>Adam&#39;s Entropy - cpp</title>
-      <link>https://www.adamgetchell.org</link>
-      <description>One particular random walk through life.</description>
-      <generator>Zola</generator>
-      <language>en</language>
-      <atom:link href="https://www.adamgetchell.org/tags/cpp/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Fri, 20 May 2022 12:57:43 -0700</lastBuildDate>
-      <item>
-          <title>A Tale of Two Test Frameworks</title>
-          <pubDate>Fri, 20 May 2022 12:57:43 -0700</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/</link>
-          <guid>https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/</guid>
-          <description xml:base="https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/">&lt;p&gt;As I&#39;ve mentioned earlier, I&#39;m writing some &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.adamgetchell.org/CDT-plusplus/&quot;&gt;scientific code&lt;/a&gt; that needs to be accurate and fast.&lt;/p&gt;
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Adam&#39;s Entropy - cpp</title>
+    <link>https://www.adamgetchell.org/tags/cpp/</link>
+    <description>One particular random walk through life.</description>
+    <language>en</language>
+    <generator>Zola</generator>
+    <atom:link href="https://www.adamgetchell.org/tags/cpp/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 20 May 2022 12:57:43 -0700</lastBuildDate>
+    
+    <item>
+      <title>A Tale of Two Test Frameworks</title>
+      <pubDate>Fri, 20 May 2022 12:57:43 -0700</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/</link>
+      <guid>https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/</guid>
+      <description xml:base="https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/">&lt;p&gt;As I&#39;ve mentioned earlier, I&#39;m writing some &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.adamgetchell.org/CDT-plusplus/&quot;&gt;scientific code&lt;/a&gt; that needs to be accurate and fast.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;That is, some entity other than me should check for inevitable errors.&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -111,6 +115,7 @@ a package manager like &lt;a rel=&quot;noopener nofollow noreferrer external&quo
 &lt;p&gt;You&#39;ll need to obtain &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://pvs-studio.com/en/&quot;&gt;PVS-Studio&lt;/a&gt; on your own license.&lt;/p&gt;
 &lt;/div&gt;
 </description>
-      </item>
-    </channel>
+    </item>
+    
+  </channel>
 </rss>

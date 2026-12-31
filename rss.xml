@@ -1,20 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
-    <channel>
-      <title>Adam&#39;s Entropy</title>
-      <link>https://www.adamgetchell.org</link>
-      <description>One particular random walk through life.</description>
-      <generator>Zola</generator>
-      <language>en</language>
-      <atom:link href="https://www.adamgetchell.org/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
-      <item>
-          <title>Building Delaunay Triangulations</title>
-          <pubDate>Sat, 27 Dec 2025 15:10:20 -0800</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/</link>
-          <guid>https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/</guid>
-          <description xml:base="https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/">&lt;p&gt;&lt;a href=&quot;https://www.adamgetchell.org/posts/designing-a-metropolis-class/&quot;&gt;Awhile ago&lt;/a&gt;, I started discussing the internals of a Metropolis class for &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://grokipedia.com/page/Markov_chain_Monte_Carlo&quot;&gt;MCMC&lt;/a&gt; sampling of ensembles
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Adam&#39;s Entropy</title>
+    <link>https://www.adamgetchell.org</link>
+    <description>One particular random walk through life.</description>
+    <language>en</language>
+    <generator>Zola</generator>
+    <atom:link href="https://www.adamgetchell.org/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    
+    <item>
+      <title>Building Delaunay Triangulations</title>
+      <pubDate>Sat, 27 Dec 2025 15:10:20 -0800</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/</link>
+      <guid>https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/</guid>
+      <description xml:base="https://www.adamgetchell.org/posts/2025-12-27-building-delaunay-triangulations/">&lt;p&gt;&lt;a href=&quot;https://www.adamgetchell.org/posts/designing-a-metropolis-class/&quot;&gt;Awhile ago&lt;/a&gt;, I started discussing the internals of a Metropolis class for &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://grokipedia.com/page/Markov_chain_Monte_Carlo&quot;&gt;MCMC&lt;/a&gt; sampling of ensembles
 produced by causal dynamical triangulations, a promising approach to quantum gravity that allows the use of computers. Well, since then I&#39;ve experienced
 a number of things:&lt;/p&gt;
 &lt;ul&gt;
@@ -64,14 +68,17 @@ still planning to do in the &lt;a rel=&quot;noopener nofollow noreferrer externa
 &lt;p&gt;Generating these automatically from commits led to another Python side quest, which I hope to publish on PyPI.&lt;/p&gt;
 &lt;/div&gt;
 </description>
-      </item>
-      <item>
-          <title>Papers</title>
-          <pubDate>Thu, 25 Dec 2025 00:00:00 -0800</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/papers/</link>
-          <guid>https://www.adamgetchell.org/papers/</guid>
-          <description xml:base="https://www.adamgetchell.org/papers/">&lt;p&gt;This page collects a small set of PDFs of possible interest.&lt;/p&gt;
+    </item>
+    
+    <item>
+      <title>Papers</title>
+      <pubDate>Thu, 25 Dec 2025 00:00:00 -0800</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/papers/</link>
+      <guid>https://www.adamgetchell.org/papers/</guid>
+      <description xml:base="https://www.adamgetchell.org/papers/">&lt;p&gt;This page collects a small set of PDFs of possible interest.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&quot;/papers/Agent-based-Modeling.pdf&quot;&gt;Agent-based Modeling&lt;/a&gt; — An introduction to agent-based modeling, with an emphasis on how to build and reason about simple ABMs.&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;/papers/cdt-survey.pdf&quot;&gt;CDT survey&lt;/a&gt; — A survey-style overview of causal dynamical triangulations and the ideas that motivate the approach.&lt;/li&gt;
@@ -80,14 +87,17 @@ still planning to do in the &lt;a rel=&quot;noopener nofollow noreferrer externa
 &lt;li&gt;&lt;a href=&quot;/papers/TraversableLorentzianWormholes-Overview.pdf&quot;&gt;Traversable Lorentzian Wormholes (Overview)&lt;/a&gt; — A high-level overview of traversable Lorentzian wormholes and the main ideas behind the work.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      </item>
-      <item>
-          <title>Projects</title>
-          <pubDate>Thu, 25 Dec 2025 00:00:00 -0800</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/projects/</link>
-          <guid>https://www.adamgetchell.org/projects/</guid>
-          <description xml:base="https://www.adamgetchell.org/projects/">&lt;p&gt;Some projects I&#39;m involved with.&lt;/p&gt;
+    </item>
+    
+    <item>
+      <title>Projects</title>
+      <pubDate>Thu, 25 Dec 2025 00:00:00 -0800</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/projects/</link>
+      <guid>https://www.adamgetchell.org/projects/</guid>
+      <description xml:base="https://www.adamgetchell.org/projects/">&lt;p&gt;Some projects I&#39;m involved with.&lt;/p&gt;
 &lt;h2 id=&quot;personal&quot;&gt;Personal&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://crates.io/crates/causal-triangulations&quot;&gt;causal-triangulations&lt;/a&gt; — Quantum gravity simulations in 1+1 dimensions using Causal Dynamical Triangulations in Rust.&lt;/li&gt;
@@ -101,14 +111,17 @@ still planning to do in the &lt;a rel=&quot;noopener nofollow noreferrer externa
 &lt;li&gt;aggieintelligence (private) — A UC Davis generative-AI chatbot for students, staff, and faculty to help find campus information and resources.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      </item>
-      <item>
-          <title>About</title>
-          <pubDate>Sun, 22 May 2022 08:25:20 -0700</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/about/</link>
-          <guid>https://www.adamgetchell.org/about/</guid>
-          <description xml:base="https://www.adamgetchell.org/about/">&lt;p&gt;This site represents my personal thoughts on various topics.&lt;/p&gt;
+    </item>
+    
+    <item>
+      <title>About</title>
+      <pubDate>Sun, 22 May 2022 08:25:20 -0700</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/about/</link>
+      <guid>https://www.adamgetchell.org/about/</guid>
+      <description xml:base="https://www.adamgetchell.org/about/">&lt;p&gt;This site represents my personal thoughts on various topics.&lt;/p&gt;
 &lt;h2 id=&quot;what-you-ll-find-here&quot;&gt;What you’ll find here&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Engineering notes and postmortems&lt;/li&gt;
@@ -132,14 +145,17 @@ still planning to do in the &lt;a rel=&quot;noopener nofollow noreferrer externa
 &lt;li&gt;Keybase: &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://keybase.io/adamgetchell&quot;&gt;https://keybase.io/adamgetchell&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      </item>
-      <item>
-          <title>A Tale of Two Test Frameworks</title>
-          <pubDate>Fri, 20 May 2022 12:57:43 -0700</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/</link>
-          <guid>https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/</guid>
-          <description xml:base="https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/">&lt;p&gt;As I&#39;ve mentioned earlier, I&#39;m writing some &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.adamgetchell.org/CDT-plusplus/&quot;&gt;scientific code&lt;/a&gt; that needs to be accurate and fast.&lt;/p&gt;
+    </item>
+    
+    <item>
+      <title>A Tale of Two Test Frameworks</title>
+      <pubDate>Fri, 20 May 2022 12:57:43 -0700</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/</link>
+      <guid>https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/</guid>
+      <description xml:base="https://www.adamgetchell.org/posts/a-tale-of-two-test-frameworks/">&lt;p&gt;As I&#39;ve mentioned earlier, I&#39;m writing some &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.adamgetchell.org/CDT-plusplus/&quot;&gt;scientific code&lt;/a&gt; that needs to be accurate and fast.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;That is, some entity other than me should check for inevitable errors.&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -236,14 +252,17 @@ a package manager like &lt;a rel=&quot;noopener nofollow noreferrer external&quo
 &lt;p&gt;You&#39;ll need to obtain &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://pvs-studio.com/en/&quot;&gt;PVS-Studio&lt;/a&gt; on your own license.&lt;/p&gt;
 &lt;/div&gt;
 </description>
-      </item>
-      <item>
-          <title>Designing a Metropolis Class</title>
-          <pubDate>Thu, 30 Jan 2020 00:39:09 -0800</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/posts/designing-a-metropolis-class/</link>
-          <guid>https://www.adamgetchell.org/posts/designing-a-metropolis-class/</guid>
-          <description xml:base="https://www.adamgetchell.org/posts/designing-a-metropolis-class/">&lt;p&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;http://arxiv.org/abs/hep-th/0105267&quot;&gt;Causal Dynamical Triangulations&lt;/a&gt; computes the path integral of the
+    </item>
+    
+    <item>
+      <title>Designing a Metropolis Class</title>
+      <pubDate>Thu, 30 Jan 2020 00:39:09 -0800</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/posts/designing-a-metropolis-class/</link>
+      <guid>https://www.adamgetchell.org/posts/designing-a-metropolis-class/</guid>
+      <description xml:base="https://www.adamgetchell.org/posts/designing-a-metropolis-class/">&lt;p&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;http://arxiv.org/abs/hep-th/0105267&quot;&gt;Causal Dynamical Triangulations&lt;/a&gt; computes the path integral of the
 quantum universe numerically.&lt;sup class=&quot;footnote-reference&quot;&gt;&lt;a href=&quot;#1&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
 &lt;p&gt;$$I_{EH}=\int\mathcal{D}[g(M)]e^{iS_{EH}} \rightarrow \sum \frac{1}{C_t}e^{-S_{R}}$$&lt;/p&gt;
 &lt;p&gt;Where $S_{EH}$ is the Einstein-Hilbert action:&lt;/p&gt;
@@ -433,14 +452,17 @@ access to the new dD Triangulation package, which I will need for (3+1)D
 path integrals.&lt;/em&gt;)&lt;/p&gt;
 &lt;/div&gt;
 </description>
-      </item>
-      <item>
-          <title>Secure, Verifiable, Public Identity</title>
-          <pubDate>Fri, 12 Aug 2016 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/posts/2016-08-11-public-identity/</link>
-          <guid>https://www.adamgetchell.org/posts/2016-08-11-public-identity/</guid>
-          <description xml:base="https://www.adamgetchell.org/posts/2016-08-11-public-identity/">&lt;p&gt;For awhile, I&#39;ve been interested in establishing a secure, verifiable, public
+    </item>
+    
+    <item>
+      <title>Secure, Verifiable, Public Identity</title>
+      <pubDate>Fri, 12 Aug 2016 00:00:00 +0000</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/posts/2016-08-11-public-identity/</link>
+      <guid>https://www.adamgetchell.org/posts/2016-08-11-public-identity/</guid>
+      <description xml:base="https://www.adamgetchell.org/posts/2016-08-11-public-identity/">&lt;p&gt;For awhile, I&#39;ve been interested in establishing a secure, verifiable, public
 identity.&lt;/p&gt;
 &lt;p&gt;There are &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://keybase.io/blog/2014-10-08/the-horror-of-a-secure-golden-key&quot;&gt;any&lt;/a&gt; &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;http://www.zdnet.com/article/microsoft-secure-boot-key-debacle-causes-security-panic/&quot;&gt;number&lt;/a&gt; of reasons to do this, for example,
 &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.youtube.com/watch?v=pDmj_xe7EIQ&quot;&gt;authenticity&lt;/a&gt; and &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://security.stackexchange.com/questions/6730/what-is-the-difference-between-authenticity-and-non-repudiation&quot;&gt;non-repudiation&lt;/a&gt;,
@@ -484,7 +506,7 @@ DNS-land; eat lunch, or have some coffee, or play your favorite game for a tick
 or two.&lt;/p&gt;
 &lt;p&gt;Now you can just add the address in ProtonMail&#39;s Wizard (Settings-&amp;gt;Domains)&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;/img/protonmail-vanity.png&quot; alt=&quot;Setup address using your domain in ProtonMail&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;Alright, vanity email address, $\checkmark$. Now it&#39;s time to secure it.&lt;/p&gt;
+&lt;p&gt;Alright, vanity email address, ✓. Now it&#39;s time to secure it.&lt;/p&gt;
 &lt;p&gt;You don&#39;t want someone to be able to fake your brand new domain. This is where
 &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://grokipedia.com/page/Domain_Name_System_Security_Extensions&quot;&gt;DNSSEC&lt;/a&gt; comes in. However, in my case, &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://joker.com&quot;&gt;Joker&lt;/a&gt;&#39;s DNS servers don&#39;t
 support it. No problem -- switch to someone who does!&lt;/p&gt;
@@ -553,14 +575,17 @@ turn on HTTP Strict Transport Security &lt;a rel=&quot;noopener nofollow norefer
 &lt;li&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://web.archive.org/web/20171107000550/https://vimeo.com/162142298&quot;&gt;User Privacy &amp;amp; Data Integrity&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 </description>
-      </item>
-      <item>
-          <title>Can LIGO Detect A Graviton?</title>
-          <pubDate>Wed, 28 Dec 2011 17:51:16 -0800</pubDate>
-          <author>Unknown</author>
-          <link>https://www.adamgetchell.org/posts/can-ligo-detect-graviton/</link>
-          <guid>https://www.adamgetchell.org/posts/can-ligo-detect-graviton/</guid>
-          <description xml:base="https://www.adamgetchell.org/posts/can-ligo-detect-graviton/">&lt;p&gt;&lt;em&gt;A lecture given 10/27/08 by Professor Freeman Dyson of the Institute of
+    </item>
+    
+    <item>
+      <title>Can LIGO Detect A Graviton?</title>
+      <pubDate>Wed, 28 Dec 2011 17:51:16 -0800</pubDate>
+      
+      <author>adam@adamgetchell.org (Adam Getchell)</author>
+      
+      <link>https://www.adamgetchell.org/posts/can-ligo-detect-graviton/</link>
+      <guid>https://www.adamgetchell.org/posts/can-ligo-detect-graviton/</guid>
+      <description xml:base="https://www.adamgetchell.org/posts/can-ligo-detect-graviton/">&lt;p&gt;&lt;em&gt;A lecture given 10/27/08 by Professor Freeman Dyson of the Institute of
 Advanced Studies at Princeton, in honor of the 100th anniversary of the
 founding of the University of California, Davis.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;$$E=\left(\frac{c^{2}}{32\pi G}\right)\omega^{2}f^{2}$$
@@ -619,6 +644,7 @@ neutrinos.&lt;/p&gt;
 &lt;p&gt;This site is built with &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.getzola.org&quot;&gt;Zola&lt;/a&gt; (theme: DeepThought) and uses &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://katex.org&quot;&gt;KaTeX&lt;/a&gt; auto-render for &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://www.latex-project.org&quot;&gt;LaTeX&lt;/a&gt;-style math.&lt;/p&gt;
 &lt;/div&gt;
 </description>
-      </item>
-    </channel>
+    </item>
+    
+  </channel>
 </rss>
